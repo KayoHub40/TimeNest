@@ -1,259 +1,426 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO METADATA -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Countdown Generator Online | Create Custom Event Timers</title>
 <meta name="description" content="Create beautiful countdown timers for birthdays, weddings, holidays, vacations, exams, and special events. Customize, save, and share your countdown online for free.">
-<meta name="keywords" content="countdown generator, countdown timer online, event countdown, free countdown maker, birthday countdown, wedding countdown">
-<meta name="theme-color" content="#7257f5">
-<meta property="og:title" content="Free Countdown Generator Online | TimeNest">
-<meta property="og:description" content="Create, customize, save, and share beautiful event countdowns for free.">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://YOUR-DOMAIN.example/">
-<title>Free Countdown Generator Online | Create Custom Event Timers — TimeNest</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="Free Countdown Generator Online | Create Custom Event Timers">
+<meta property="og:description" content="Create, customize, save and share countdown timers for any special moment.">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Countdown Generator Online">
+<meta name="twitter:description" content="Create beautiful countdown timers and share them for free.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TimeNest Countdown Generator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<!-- EXTERNAL RESOURCES (optional: the app falls back to system fonts if blocked) -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#7257f5;--primary2:#9b83ff;--accent:#f472b6;--bg:#f7f8fc;--surface:#fff;--text:#202238;--muted:#777b90;--border:#e8eaf1;--shadow:0 14px 45px rgba(36,31,79,.08);--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.55}body.dark{--bg:#111326;--surface:#1b1e35;--text:#f3f2ff;--muted:#a7a8c0;--border:#30334e;--shadow:0 14px 45px rgba(0,0,0,.22)}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800;letter-spacing:-.6px}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 7px 18px #7257f544}.navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.92rem;font-weight:600}.navlinks a:hover{color:var(--primary)}.nav-actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover{transform:translateY(-1px)}.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 18px #7257f533}.btn-soft{background:color-mix(in srgb,var(--primary) 10%,var(--surface));color:var(--primary);border:1px solid color-mix(in srgb,var(--primary) 20%,var(--border))}.btn-outline{background:var(--surface);border:1px solid var(--border);color:var(--text)}.btn-danger{background:#fff0f0;color:#d33}.icon-btn{width:42px;height:42px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:18px}.menu-btn{display:none}.ad-slot{min-height:0;margin:14px auto 24px;text-align:center;color:var(--muted);font-size:.7rem;letter-spacing:1.2px}.ad-slot .ad-inner{min-height:0;border:1px dashed var(--border);border-radius:12px;padding:5px;max-width:970px;margin:auto}.ad-slot[data-enabled="false"]{display:none}.ad-label{display:block;font-size:9px;margin-bottom:3px;color:#9a9bad}.hero{padding:64px 0 35px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:30px;background:#eeeaff;color:var(--primary);font-weight:700;font-size:.78rem}.hero h1{font-size:clamp(2.45rem,5vw,4.2rem);line-height:1.08;letter-spacing:-2.7px;margin:19px 0}.gradient-text{background:linear-gradient(100deg,var(--primary),#d45caa);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}.trust{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.86rem}.trust span:before{content:"✓";color:#16a36a;font-weight:900;margin-right:7px}.demo-wrap{padding:15px;border-radius:30px;background:linear-gradient(135deg,#e7e1ff,#fce6f1);transform:rotate(1deg)}.count-card{position:relative;overflow:hidden;border-radius:23px;padding:32px;background:linear-gradient(135deg,#33256f,#7655df 60%,#b45ac1);color:white;min-height:300px;display:flex;flex-direction:column;justify-content:center;text-align:center;box-shadow:0 22px 50px #4e3a9a33}.count-card:before,.count-card:after{content:"✦";position:absolute;color:#ffffff66;font-size:35px}.count-card:before{top:18px;left:25px}.count-card:after{bottom:20px;right:30px}.count-title{font-size:1.45rem;font-weight:700;margin:0 0 23px}.digits{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.digit{background:#ffffff1c;border:1px solid #ffffff2b;border-radius:14px;padding:16px 5px;backdrop-filter:blur(8px)}.digit strong{font-size:clamp(1.65rem,3.3vw,2.5rem);display:block;line-height:1.2;font-variant-numeric:tabular-nums}.digit small{font-size:.68rem;letter-spacing:1.2px;text-transform:uppercase;color:#ffffffc9}.demo-note{font-size:.8rem;color:#ffffffc9;margin-top:18px}.section{padding:62px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 32px}.section-head h2{font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-1.2px;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}.generator-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:20px;align-items:start}.editor{padding:25px}.preview-panel{padding:22px;position:sticky;top:92px}.panel-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:19px}.panel-title h3{margin:0;font-size:1.12rem}.field{margin-bottom:15px}.field label{display:block;font-size:.83rem;font-weight:700;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:12px 13px;color:var(--text);outline:none;min-height:46px}.field textarea{min-height:78px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px #7257f51a}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{font-size:.76rem;color:var(--muted);margin-top:5px}.quickdates{display:flex;gap:7px;flex-wrap:wrap;margin:2px 0 17px}.quickdates button{border:1px solid var(--border);background:var(--surface);color:var(--muted);padding:7px 10px;border-radius:9px;font-size:.75rem}.quickdates button:hover{border-color:var(--primary);color:var(--primary)}.editor-actions{display:flex;gap:9px;flex-wrap:wrap}.editor-actions .btn{flex:1}.error{color:#d33;font-size:.8rem;min-height:19px;margin:5px 0}.preview-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px}.preview-toolbar strong{font-size:.95rem}.preview-actions{display:flex;gap:7px}.preview-actions button{padding:8px 10px;font-size:.77rem}.preview-card{--count-bg:linear-gradient(135deg,#33256f,#7655df 60%,#b45ac1);background:var(--count-bg);color:var(--count-text,#fff);border-radius:19px;min-height:330px;padding:30px 22px;display:flex;flex-direction:column;justify-content:center;text-align:center;position:relative;overflow:hidden;border:var(--preview-border,0px) solid var(--preview-border-color,transparent);box-shadow:var(--preview-shadow,none)}.preview-card .event-title{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;line-height:1.2;margin:0 0 10px;overflow-wrap:anywhere}.preview-card .event-desc{font-size:.9rem;opacity:.8;margin:0 0 24px;overflow-wrap:anywhere}.preview-card .digits{gap:9px}.preview-card .digit{background:var(--digit-bg,#ffffff1c);border-color:var(--digit-border,#ffffff2b);border-radius:var(--digit-radius,13px);padding:17px 4px}.preview-card .digit strong{color:var(--number-color,inherit);font-size:clamp(1.5rem,3.5vw,2.6rem)}.preview-card .digit small{color:var(--label-color,#ffffffc9)}.preview-date{font-size:.78rem;opacity:.78;margin-top:20px}.preview-card.minimal{background:#fff;color:#27243a;border:1px solid #e9e5f3}.preview-card.minimal .digit{background:#f5f2ff;border:0}.preview-card.minimal .digit small{color:#777}.preview-card.gradient{background:linear-gradient(135deg,#7257f5,#e76bb3)}.preview-card.neon{background:#101322;color:#8fffe0;box-shadow:inset 0 0 35px #3df4c022}.preview-card.neon .digit{background:#1a2530;border:1px solid #48f3c955}.preview-card.elegant{background:#f4eddf;color:#443b31;font-family:"Playfair Display",serif}.preview-card.elegant .digit{background:#fffaf0;border:1px solid #e4d5bd}.preview-card.elegant .digit small{color:#897b68;font-family:"DM Sans",sans-serif}.preview-card.festive{background:linear-gradient(135deg,#e54c65,#ff9d55);}.preview-card.glass{background:linear-gradient(135deg,#4e74a8,#8d6db6);}.preview-card.retro{background:#172b25;color:#b7f58b;font-family:monospace}.preview-card.retro .digit{background:#0d1b16;border:1px solid #80b95a}.preview-card.nature{background:linear-gradient(135deg,#214c3a,#7c9d65)}.preview-card.black{background:linear-gradient(135deg,#090909,#28231c);color:#e8c77b}.preview-card.black .digit{background:#ffffff0c;border:1px solid #c6a45c55}.preview-card .spark{position:absolute;opacity:.45;font-size:25px;pointer-events:none}.preview-card .spark.one{top:16px;left:20px}.preview-card .spark.two{right:20px;bottom:16px}.style-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:9px 0 18px}.style-choice{border:1px solid var(--border);background:var(--surface);border-radius:11px;padding:8px 4px;color:var(--muted);font-size:.7rem;font-weight:700}.style-choice i{display:block;height:24px;border-radius:6px;margin-bottom:6px;background:linear-gradient(135deg,#7257f5,#e76bb3)}.style-choice[aria-pressed="true"]{border-color:var(--primary);color:var(--primary);box-shadow:0 0 0 2px #7257f51a}.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.custom-grid .field{margin-bottom:10px}.color-field{height:44px!important;padding:4px!important}.saved-grid,.template-grid,.feature-grid,.steps-grid,.popular-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.saved-card,.template-card,.feature-card,.step-card,.popular-card{padding:19px;background:var(--surface);border:1px solid var(--border);border-radius:17px}.saved-card h3,.template-card h3,.popular-card h3{margin:0 0 5px;font-size:1rem}.saved-card p,.template-card p,.feature-card p,.step-card p,.popular-card p{color:var(--muted);font-size:.85rem;margin:5px 0 13px}.saved-actions{display:flex;gap:7px;flex-wrap:wrap}.saved-actions button{font-size:.75rem;padding:7px 10px}.template-emoji,.feature-icon,.step-icon{width:42px;height:42px;border-radius:13px;background:#f0edff;display:grid;place-items:center;font-size:21px;margin-bottom:13px}.template-card{transition:.2s}.template-card:hover,.feature-card:hover,.popular-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.template-filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter-btn{padding:8px 13px;border-radius:20px;border:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:.8rem}.filter-btn.active{background:var(--primary);color:white;border-color:var(--primary)}.search{max-width:360px;margin:0 auto 22px}.search input{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text)}.empty{text-align:center;padding:35px;color:var(--muted);grid-column:1/-1}.feature-grid{grid-template-columns:repeat(4,1fr)}.feature-card{padding:20px}.feature-card h3{font-size:.96rem;margin:0}.steps-grid{grid-template-columns:repeat(3,1fr)}.step-card{padding:24px}.step-card h3{margin:0}.popular-card{background:linear-gradient(145deg,var(--surface),color-mix(in srgb,var(--primary) 5%,var(--surface)))}.popular-card .btn{font-size:.78rem;padding:9px 12px}.faq-list{max-width:820px;margin:auto}.faq-item{border-bottom:1px solid var(--border)}.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 2px;color:var(--text);font-weight:700;display:flex;justify-content:space-between;gap:15px}.faq-a{display:none;color:var(--muted);padding:0 25px 18px 2px;font-size:.9rem}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}.seo-copy{max-width:850px;margin:auto;color:var(--muted)}.seo-copy h3{color:var(--text);margin-top:25px}.footer{padding:45px 0 25px;background:var(--surface);border-top:1px solid var(--border)}.footer-inner{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-links{display:flex;gap:17px;flex-wrap:wrap;color:var(--muted);font-size:.85rem}.copyright{color:var(--muted);font-size:.8rem;margin-top:28px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#202238;color:white;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100;font-size:.88rem}.toast.show{opacity:1;transform:translate(-50%,0)}.modal{position:fixed;inset:0;background:#090914b8;z-index:90;display:none;place-items:center;padding:20px}.modal.open{display:grid}.modal-box{width:min(650px,100%);max-height:90vh;overflow:auto;background:var(--surface);border-radius:20px;padding:22px}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal-head h3{margin:0}.modal textarea{width:100%;min-height:100px;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);margin:10px 0}.fullscreen-preview{position:fixed;inset:0;z-index:110;background:#111;display:none;align-items:center;justify-content:center;padding:25px}.fullscreen-preview.open{display:flex}.fullscreen-preview .preview-card{width:min(1100px,100%);min-height:min(650px,90vh)}.close-full{position:absolute;top:20px;right:20px}.small-muted{font-size:.75rem;color:var(--muted)}.hidden{display:none!important}
-@media(max-width:900px){.navlinks{display:none;position:absolute;top:73px;left:0;right:0;background:var(--surface);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--border)}.navlinks.open{display:flex}.menu-btn{display:inline-grid;place-items:center}.hero{grid-template-columns:1fr;gap:25px;padding-top:42px}.hero-copy{text-align:center}.hero-copy p{margin:auto}.hero-actions,.trust{justify-content:center}.generator-grid{grid-template-columns:1fr}.preview-panel{position:static}.feature-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.container{width:min(100% - 24px,1160px)}.nav{height:65px}.navlinks{top:64px}.nav-actions .btn{display:none}.brand{font-size:1.1rem}.hero{padding:35px 0 20px}.hero h1{letter-spacing:-1.7px}.hero p{font-size:.96rem}.section{padding:45px 0}.editor,.preview-panel{padding:17px}.two{grid-template-columns:1fr 1fr}.digits{gap:6px}.digit{padding:12px 2px}.preview-card{padding:27px 12px;min-height:290px}.preview-card .digit{padding:13px 2px}.style-grid{grid-template-columns:repeat(5,1fr)}.saved-grid,.template-grid,.popular-grid{grid-template-columns:1fr 1fr}.feature-grid{grid-template-columns:1fr 1fr}.steps-grid{grid-template-columns:1fr}.editor-actions .btn{min-width:42%}.footer-inner{display:block}.footer-links{margin-top:18px;gap:12px}.demo-wrap{padding:9px}.count-card{padding:25px 13px;min-height:260px}.count-title{font-size:1.2rem}}
-@media(max-width:390px){.saved-grid,.template-grid,.popular-grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.digits{gap:4px}.digit strong{font-size:1.45rem}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* 1. VARIABLES */
+:root{--p:#7257F5;--p2:#9B83FF;--a:#F472B6;--bg:#F7F8FC;--card:#fff;--tx:#202238;--mu:#777B90;--bd:#E8EAF1;--ok:#16A36A;--wn:#F59E0B;--sh:0 8px 30px rgba(32,34,56,.08)}
+[data-theme=dark]{--bg:#0e1224;--card:#171c33;--tx:#eef0ff;--mu:#9aa0c0;--bd:#262c4a;--sh:0 8px 30px rgba(0,0,0,.4)}
+/* 2. RESET + 3. TYPOGRAPHY */
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.02em}h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800}
+a{color:var(--p)}[hidden]{display:none!important}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}section{padding:44px 0}
+.sub,.hint{color:var(--mu)}.hint{font-size:.85rem;margin:.4em 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+/* 4. BUTTONS + FORMS */
+.btn,button{font:inherit;cursor:pointer}
+.btn{display:inline-block;border:0;border-radius:12px;padding:.7em 1.2em;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 16px rgba(114,87,245,.3);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.alt{background:var(--card);color:var(--p);border:1.5px solid var(--bd);box-shadow:none}.btn:disabled{opacity:.6}
+.btn.sm{padding:.45em .8em;font-size:.85rem}
+label{display:block;font-size:.85rem;font-weight:600;margin:10px 0}
+input,select,textarea{width:100%;font:inherit;padding:.6em .7em;margin-top:4px;border:1.5px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+input[type=color]{padding:2px;height:38px}input[type=range]{padding:0;accent-color:var(--p)}input[type=checkbox]{width:auto;margin-right:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:.3em .8em;font-size:.82rem}.chip[aria-pressed=true]{background:var(--p);color:#fff;border-color:var(--p)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px;box-shadow:var(--sh)}
+/* 5. NAVIGATION */
+.hd{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:16px;padding:10px 20px;background:var(--card);border-bottom:1px solid var(--bd)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.2rem;color:var(--tx);text-decoration:none}
+#nav{display:flex;gap:4px;margin-left:auto}#nav a{padding:.4em .8em;border-radius:8px;color:var(--mu);text-decoration:none;font-weight:600;font-size:.92rem}#nav a:hover,#nav a.on{color:var(--p);background:rgba(114,87,245,.1)}
+.hr{display:flex;gap:8px;align-items:center}#th,#mb{border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;width:40px;height:40px}#mb{display:none}
+/* 6. HERO */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding-top:36px}.lead{font-size:1.1rem;color:var(--mu)}.cta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.trust{display:flex;gap:16px;flex-wrap:wrap;list-style:none;padding:0;color:var(--ok);font-weight:700;font-size:.9rem}
+/* 7. GENERATOR */
+.gen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}.pvc{position:sticky;top:76px;display:grid;gap:14px}
+details>summary{cursor:pointer;font-weight:800;padding:8px 0}details{border-bottom:1px solid var(--bd);padding:4px 0}details:last-child{border:0}
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px}.sty{border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);padding:6px;font-size:.78rem;font-weight:600}.sty i{display:block;height:30px;border-radius:8px;margin-bottom:4px}.sty[aria-pressed=true]{border-color:var(--p)}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.err{color:#d93a3a;font-weight:600;margin:0}.acts{display:flex;flex-wrap:wrap;gap:8px}.acts .btn{flex:1 1 auto;text-align:center}
+.ban{background:rgba(114,87,245,.12);border-radius:12px;padding:12px 16px;margin-bottom:16px;font-weight:600}
+/* 8. COUNTDOWN DISPLAY */
+.pv{container-type:inline-size;position:relative;overflow:hidden;padding:calc(var(--g)*1.4);border-radius:20px;background:linear-gradient(135deg,var(--b1),var(--b2));color:var(--t);text-align:var(--al);border:var(--bw) solid var(--bc);font-family:var(--tf),sans-serif}
+.pv>*{position:relative}.pv>.dc{position:absolute;inset:0;pointer-events:none}.pv.soon{box-shadow:0 0 0 3px var(--nm)}
+.pv .cc{display:block;text-transform:uppercase;letter-spacing:.1em;color:var(--lb);font-weight:700;font-size:12px}
+.pv h3{margin:.25em 0;font-size:calc(var(--fs)*1px);line-height:1.2;overflow-wrap:anywhere}.pv p{margin:.3em 0;color:var(--lb)}.pv .ds{color:var(--t);opacity:.85}
+.un{display:flex;gap:var(--g);margin:1em 0}.u{flex:1;min-width:0;text-align:center;padding:.7em .2em;border-radius:var(--r);background:var(--cd2);backdrop-filter:blur(8px)}
+.u b{display:block;font:700 calc(clamp(22px,10cqw,64px)*var(--ns))/1.1 var(--nf),monospace;color:var(--nm);font-variant-numeric:tabular-nums}
+.u i{font-style:normal;font-size:clamp(10px,2.6cqw,14px);color:var(--lb);text-transform:uppercase;letter-spacing:.08em}
+.pv.gl .u b{text-shadow:0 0 12px var(--nm),0 0 28px var(--nm)}.pv .st{font-weight:800;color:var(--nm);font-size:1.2em}.pv .wh{font-size:.9em}
+.dc span{position:absolute;font-size:clamp(16px,5cqw,30px);opacity:.85;animation:fl 4s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-8px)}}
+.pv:fullscreen{display:flex;flex-direction:column;justify-content:center;border-radius:0}
+.pvw.xp{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:16px}.pvw.xp .pv{width:min(1100px,100%)}
+/* 9. TEMPLATES / SAVED / POPULAR / FEATURES */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.tc{display:flex;flex-direction:column;gap:6px}.tc i,.sw{display:block;height:54px;border-radius:12px}
+.tc small{color:var(--mu)}.tc .btn{margin-top:auto}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.tools input{max-width:280px;margin:0}
+.feat{transition:transform .2s}.feat:hover{transform:translateY(-4px)}.feat b{font-size:1.8rem}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sv{display:grid;gap:8px}.sv .rm{font-weight:800;color:var(--p)}.sv .b{display:flex;gap:6px;flex-wrap:wrap}.empty{color:var(--mu);text-align:center;padding:24px}
+.faq details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 16px;margin-bottom:8px}.faq p{color:var(--mu);margin:.3em 0 .8em}
+/* 13. ADS */
+.ad{max-width:1180px;margin:14px auto;padding:0 20px;text-align:center}.ad small{display:block;color:var(--mu);font-size:.7rem}.ad .slot{background:rgba(120,120,140,.06);border-radius:8px;overflow:hidden;max-width:100%}
+/* 14. FOOTER */
+footer{border-top:1px solid var(--bd);background:var(--card);padding:30px 0;margin-top:30px;font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0}footer .ph{color:var(--mu)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);background:var(--ok);color:#fff;padding:.7em 1.2em;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:99;max-width:90vw}#toast.show{opacity:1;transform:translate(-50%,0)}#toast.bad{background:#d93a3a}
+body.emb>*:not(.ehost){display:none!important}.emb .pv{border-radius:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+/* 15. RESPONSIVE */
+@media(max-width:900px){.hero,.gen{grid-template-columns:1fr}.pvc{position:static;order:-1}.steps{grid-template-columns:1fr}#mb{display:block}#nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--card);padding:10px;border-bottom:1px solid var(--bd)}#nav.open{display:flex}.hr .btn{display:none}.hr{margin-left:auto}}
+@media(max-width:480px){.row,.ctl{grid-template-columns:1fr}.acts .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
-<header class="topbar"><div class="container nav">
-<a class="brand" href="#home"><span class="brand-mark">◷</span>TimeNest</a>
-<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#generator">Create Countdown</a><a href="#templates">Templates</a><a href="#saved">My Countdowns</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
-<div class="nav-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">☾</button><a class="btn btn-primary" href="#generator">Create Countdown ↗</a><button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
-</div></header>
+<body id="top">
+<div id="toast" role="status"></div><div class="sr" id="sr" aria-live="polite"></div>
+<header class="hd">
+ <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#7257F5"/><path d="M10 7h12M10 25h12M11 7c0 6 5 6 5 9s-5 3-5 9M21 7c0 6-5 6-5 9s5 3 5 9" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>TimeNest</a>
+ <nav id="nav" aria-label="Main"><a href="#top">Home</a><a href="#generator">Create Countdown</a><a href="#templates">Templates</a><a href="#saved">My Countdowns</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+ <div class="hr"><a class="btn sm" href="#generator">Create Countdown</a><button id="th" aria-label="Toggle dark mode">🌙</button><button id="mb" aria-label="Menu" aria-expanded="false">☰</button></div>
+</header>
+<div class="ad" id="ad-header" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA HEADER START --><!-- PASTE YOUR REAL ADSTERRA CODE HERE --><!-- ADSTERRA HEADER END --></div></div>
+<main>
+<section class="hero wrap">
+ <div><h1>Create Beautiful Countdowns for Every Special Moment</h1>
+ <p class="lead">Count down to birthdays, weddings, holidays, vacations, launches, and life's biggest milestones. Create your personalized countdown in seconds and share it with everyone.</p>
+ <div class="cta"><a class="btn" href="#generator">Create Your Countdown</a><a class="btn alt" href="#templates">Explore Templates</a></div>
+ <ul class="trust"><li>✓ Free Forever</li><li>✓ No Account Required</li><li>✓ Easy to Share</li></ul></div>
+ <div id="heroPv" aria-label="Live demo: countdown to the New Year"></div>
+</section>
+<div class="ad" id="ad-hero" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA HERO START --><!-- PASTE YOUR REAL ADSTERRA CODE HERE --><!-- ADSTERRA HERO END --></div></div>
 
-<!-- ADSTERRA HEADER START --><div class="container ad-slot" id="ad-header"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA HEADER END -->
-
-<main id="home">
-<section class="container hero">
-<div class="hero-copy"><span class="eyebrow">✦ A little excitement, every second</span><h1>Create Beautiful Countdowns for <span class="gradient-text">Every Special Moment</span></h1><p>Count down to birthdays, weddings, holidays, vacations, launches, and life's biggest milestones. Create your personalized countdown in seconds and share it with everyone.</p><div class="hero-actions"><a class="btn btn-primary" href="#generator">Create Your Countdown →</a><a class="btn btn-outline" href="#templates">Explore Templates</a></div><div class="trust"><span>Free forever</span><span>No account required</span><span>Easy to share</span></div></div>
-<div class="demo-wrap"><div class="count-card"><h2 class="count-title">New Year Celebration ✨</h2><div class="digits" id="heroDigits"></div><div class="demo-note">A fresh beginning is just around the corner</div></div></div>
+<section id="generator" class="wrap">
+ <h2>Countdown Generator</h2><p class="sub">Enter your event, pick a style, and watch your countdown update live.</p>
+ <div class="ban" id="shared" hidden>Someone shared this countdown with you. Customize your own copy below.</div>
+ <div class="gen" id="gen">
+  <div class="card">
+   <details open><summary>1. Event details</summary>
+    <label>Event name<input data-k="name" maxlength="80" placeholder="e.g. My Birthday Celebration" autocomplete="off"></label>
+    <div class="row"><label>Date<input type="date" data-k="date"></label><label>Time<input type="time" data-k="time"></label></div>
+    <label>Time zone<select data-k="tz" id="tz"></select></label><p class="hint" id="tzn"></p>
+    <div class="chips" id="quick" aria-label="Quick dates"></div>
+    <label>Category<select data-k="cat" id="cat"></select></label>
+    <label>Description (optional)<textarea data-k="desc" rows="2" maxlength="300"></textarea></label>
+   </details>
+   <details open><summary>2. Style</summary><div class="styles" id="styles"></div></details>
+   <details><summary>3. Customize</summary><div class="ctl" id="ctl"></div></details>
+   <details><summary>4. Repeat (optional)</summary>
+    <label>Repeat<select data-k="rec"><option value="none">Does not repeat</option><option value="year">Every year</option><option value="month">Every month</option><option value="week">Every week</option></select></label>
+    <label>If the date is February 29 in a non-leap year<select data-k="leap"><option value="feb28">Use February 28</option><option value="mar1">Use March 1</option></select></label>
+    <p class="hint">Repeating countdowns jump to the next occurrence after the event passes. Months without the chosen day use their last day.</p>
+   </details>
+  </div>
+  <div class="pvc">
+   <div class="pvw" id="pvw"><div id="mainPv"></div></div>
+   <p class="hint" id="tot"></p><p class="err" id="err" role="alert"></p>
+   <div class="acts"><button class="btn" id="create">Create Countdown</button><button class="btn" id="save">Save Countdown</button><button class="btn alt" id="xp">Preview mode</button><button class="btn alt" id="fs">Fullscreen</button><button class="btn alt" id="reset">Reset</button></div>
+   <div class="card"><b>Share</b>
+    <label>Countdown link<input id="lnk" readonly placeholder="Choose a valid date to get a link"></label>
+    <div class="acts"><button class="btn sm" id="cl">Copy Countdown Link</button><button class="btn sm alt" id="cd">Copy Event Details</button><button class="btn sm alt" id="wa">WhatsApp</button><button class="btn sm alt" id="fb">Facebook</button><button class="btn sm alt" id="xx">X</button><button class="btn sm alt" id="nat" hidden>Share…</button></div></div>
+   <div class="card"><b>Download image</b>
+    <div class="row"><label>Format<select id="fm"><option value="png">PNG</option><option value="jpeg">JPEG</option></select></label>
+    <label>Size<select id="sz"><option value="1080x1080">1080 × 1080 (square)</option><option value="1080x1350">1080 × 1350 (portrait)</option><option value="1080x1920">1080 × 1920 (story)</option><option value="1200x628">1200 × 628 (link preview)</option><option value="1920x1080">1920 × 1080 (HD)</option></select></label></div>
+    <button class="btn sm" id="dl">Download Image</button></div>
+   <details class="card"><summary>Embed on your website</summary>
+    <div class="row"><label>Width (px)<input type="number" id="ew" value="600" min="200" max="2000"></label><label>Height (px)<input type="number" id="eh" value="250" min="100" max="1200"></label></div>
+    <label><input type="checkbox" id="er">Responsive width (100%)</label>
+    <textarea id="ec" rows="3" readonly></textarea>
+    <div class="acts"><button class="btn sm" id="ecp">Copy Embed Code</button><button class="btn sm alt" id="epv">Preview Embed</button></div>
+    <p class="hint" id="en">The embed only works once this page is hosted at a public URL.</p><div id="ep"></div></details>
+   <div class="ad" id="ad-generator" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA GENERATOR START --><!-- PASTE YOUR REAL ADSTERRA 300x250 CODE HERE --><!-- ADSTERRA GENERATOR END --></div></div>
+  </div>
+ </div>
 </section>
 
-<!-- ADSTERRA HERO START --><div class="container ad-slot" id="ad-hero"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA HERO END -->
+<section id="templates" class="wrap"><h2>Countdown Templates</h2><p class="sub">Pick a template, then choose your own date and time. Dates are never pre-filled for holidays, so you stay in control.</p>
+ <div class="tools"><input type="search" id="tq" placeholder="Search templates" aria-label="Search templates"><div class="chips" id="tcats"></div></div><div class="grid" id="tgrid"></div></section>
+<div class="ad" id="ad-templates" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA TEMPLATES START --><!-- PASTE YOUR REAL ADSTERRA CODE HERE --><!-- ADSTERRA TEMPLATES END --></div></div>
 
-<section class="section" id="generator"><div class="container"><div class="section-head"><span class="eyebrow">YOUR MOMENT STARTS HERE</span><h2>Make your own countdown</h2><p>Choose the moment, personalize the look, then save or share your countdown.</p></div>
-<div class="generator-grid">
-<div class="panel editor">
-<div class="panel-title"><h3>✦ Event details</h3><span class="small-muted">All fields stay in your browser</span></div>
-<div class="field"><label for="eventName">Event name *</label><input id="eventName" maxlength="70" placeholder="e.g. My Birthday Celebration" value="My Special Day"></div>
-<div class="two"><div class="field"><label for="eventDate">Event date *</label><input type="date" id="eventDate"></div><div class="field"><label for="eventTime">Event time</label><input type="time" id="eventTime" value="00:00"></div></div>
-<div class="quickdates"><button data-days="1">Tomorrow</button><button data-days="7">In 7 days</button><button data-days="30">In 30 days</button><button data-days="90">In 90 days</button><button data-months="6">In 6 months</button><button data-months="12">In 1 year</button></div>
-<div class="two"><div class="field"><label for="eventZone">Event time zone</label><select id="eventZone"></select></div><div class="field"><label for="eventCategory">Category</label><select id="eventCategory"><option>Birthday</option><option>Wedding</option><option>Anniversary</option><option>Holiday</option><option>Vacation</option><option>Exam</option><option>Graduation</option><option>Product Launch</option><option>Business Event</option><option>Concert</option><option>Sports Event</option><option>Baby Arrival</option><option>Custom Event</option></select></div></div>
-<div class="field"><label for="eventDescription">Description (optional)</label><textarea id="eventDescription" maxlength="180" placeholder="Add a little note about this special moment..."></textarea></div>
-<div class="panel-title"><h3>🎨 Choose a countdown style</h3></div>
-<div class="style-grid" id="styleGrid">
-<button class="style-choice" data-style="digital" aria-pressed="false"><i style="background:#33256f"></i>Digital</button><button class="style-choice" data-style="minimal" aria-pressed="false"><i style="background:#f5f2ff"></i>Minimal</button><button class="style-choice" data-style="gradient" aria-pressed="true"><i></i>Gradient</button><button class="style-choice" data-style="neon" aria-pressed="false"><i style="background:#101322"></i>Neon</button><button class="style-choice" data-style="elegant" aria-pressed="false"><i style="background:#e9dfca"></i>Elegant</button><button class="style-choice" data-style="festive" aria-pressed="false"><i style="background:#e54c65"></i>Festive</button><button class="style-choice" data-style="glass" aria-pressed="false"><i style="background:#7896bd"></i>Glass</button><button class="style-choice" data-style="retro" aria-pressed="false"><i style="background:#172b25"></i>Retro</button><button class="style-choice" data-style="nature" aria-pressed="false"><i style="background:#477653"></i>Nature</button><button class="style-choice" data-style="black" aria-pressed="false"><i style="background:#17130e"></i>Luxury</button>
-</div>
-<div class="panel-title"><h3>Customize your design</h3></div>
-<div class="custom-grid">
-<div class="field"><label for="bgColor">Custom background</label><input class="color-field" type="color" id="bgColor" value="#7257f5"></div>
-<div class="field"><label for="numberColor">Number color</label><input class="color-field" type="color" id="numberColor" value="#ffffff"></div>
-<div class="field"><label for="textColor">Title color</label><input class="color-field" type="color" id="textColor" value="#ffffff"></div>
-<div class="field"><label for="cardRadius">Card roundness</label><select id="cardRadius"><option value="12">Subtle</option><option value="20" selected>Rounded</option><option value="30">Extra rounded</option></select></div>
-</div>
-<div class="field"><label><input type="checkbox" id="decorations" checked style="width:auto;min-height:0"> Add little decorative sparkles</label></div>
-<div class="error" id="formError" role="alert"></div>
-<div class="editor-actions"><button class="btn btn-primary" id="createBtn">Update countdown ✨</button><button class="btn btn-outline" id="resetBtn" type="button">Reset</button></div>
-<div class="editor-actions" style="margin-top:9px"><button class="btn btn-soft" id="saveBtn">Save countdown</button><button class="btn btn-outline" id="shareBtn">Share countdown ↗</button></div>
-<div class="small-muted" style="margin-top:12px">Dates and times are interpreted in the selected event time zone. Saved countdowns remain on this browser only.</div>
-<!-- ADSTERRA GENERATOR START --><div class="ad-slot" id="ad-generator"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA GENERATOR END -->
-</div>
-<div class="panel preview-panel" id="previewPanel"><div class="preview-toolbar"><strong>Live preview</strong><div class="preview-actions"><button class="btn btn-outline" id="expandBtn">Preview mode</button><button class="btn btn-outline" id="fullscreenBtn">⛶</button></div></div>
-<div class="preview-card gradient" id="previewCard"><span class="spark one">✦</span><span class="spark two">✧</span><h2 class="event-title" id="previewTitle">My Special Day</h2><p class="event-desc" id="previewDesc"></p><div class="digits" id="previewDigits"></div><div class="preview-date" id="previewDate"></div></div>
-<div class="panel-title" style="margin:18px 0 10px"><h3>Export & share</h3></div>
-<div class="two"><div class="field"><label for="exportSize">Image size</label><select id="exportSize"><option value="1080,1080">Square · 1080 × 1080</option><option value="1080,1350">Portrait · 1080 × 1350</option><option value="1080,1920">Story · 1080 × 1920</option><option value="1200,628">Landscape · 1200 × 628</option><option value="1920,1080">Widescreen · 1920 × 1080</option></select></div><div class="field"><label for="exportFormat">File format</label><select id="exportFormat"><option value="png">PNG</option><option value="jpeg">JPEG</option></select></div></div>
-<div class="editor-actions"><button class="btn btn-primary" id="downloadBtn">Download image ↓</button><button class="btn btn-outline" id="copyLinkBtn">Copy link</button></div>
-<div class="editor-actions" style="margin-top:9px"><button class="btn btn-outline" id="whatsappBtn">WhatsApp</button><button class="btn btn-outline" id="facebookBtn">Facebook</button><button class="btn btn-outline" id="xBtn">X</button></div>
-<div class="field" style="margin-top:14px"><label for="embedCode">Website embed code</label><textarea id="embedCode" readonly rows="2" placeholder="Create a share link to generate embed code"></textarea><button class="btn btn-soft" id="copyEmbedBtn" style="margin-top:7px">Copy embed code</button><div class="hint">Embedding requires this page to be hosted publicly. Local file URLs will not work on other websites.</div></div>
-</div>
-</div></div></section>
+<section id="saved" class="wrap"><div class="tools"><h2 style="margin:0">My Countdowns</h2><button class="btn sm" id="newc">Create New</button></div>
+ <div class="grid" id="sgrid"></div><p class="hint">Saved countdowns live in this browser only and do not sync across devices.</p></section>
 
-<!-- ADSTERRA MIDDLE START --><div class="container ad-slot" id="ad-middle"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA MIDDLE END -->
+<section id="popular" class="wrap"><h2>Popular Countdown Ideas</h2><div class="grid" id="pgrid"></div></section>
+<div class="ad" id="ad-middle" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA MIDDLE START --><!-- PASTE YOUR REAL ADSTERRA CODE HERE --><!-- ADSTERRA MIDDLE END --></div></div>
 
-<section class="section" id="templates"><div class="container"><div class="section-head"><span class="eyebrow">GET INSPIRED</span><h2>Start with a ready-made template</h2><p>Pick an occasion to fill in an event name and suggested look. You can change every detail.</p></div>
-<div class="search"><input id="templateSearch" type="search" placeholder="Search templates..."></div><div class="template-filters" id="templateFilters"><button class="filter-btn active" data-filter="All">All</button><button class="filter-btn" data-filter="Birthday">Birthday</button><button class="filter-btn" data-filter="Love">Love</button><button class="filter-btn" data-filter="Holiday">Holiday</button><button class="filter-btn" data-filter="Travel">Travel</button><button class="filter-btn" data-filter="Education">Education</button><button class="filter-btn" data-filter="Business">Business</button><button class="filter-btn" data-filter="Family">Family</button></div>
-<div class="template-grid" id="templateGrid"></div>
-<!-- ADSTERRA TEMPLATES START --><div class="ad-slot" id="ad-templates"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA TEMPLATES END -->
-</div></section>
-
-<section class="section" id="saved"><div class="container"><div class="section-head"><span class="eyebrow">YOUR PERSONAL COLLECTION</span><h2>My Countdowns</h2><p>Your saved events are stored locally in this browser.</p></div><div class="saved-grid" id="savedGrid"><div class="empty">You haven't saved any countdowns yet. Create your first countdown!</div></div></div></section>
-
-<section class="section" id="popular"><div class="container"><div class="section-head"><h2>What are you counting down to?</h2><p>Explore popular countdown ideas and make the next big moment feel even closer.</p></div><div class="popular-grid" id="popularGrid"></div></div></section>
-
-<section class="section" id="how"><div class="container"><div class="section-head"><span class="eyebrow">SIMPLE AS 1, 2, 3</span><h2>How it works</h2><p>Your next memorable countdown is only a few clicks away.</p></div><div class="steps-grid"><article class="step-card"><div class="step-icon">📅</div><h3>1. Create your event</h3><p>Enter your event name, choose a date and time, and select the appropriate time zone.</p></article><article class="step-card"><div class="step-icon">🎨</div><h3>2. Personalize your countdown</h3><p>Choose your favorite theme, customize the colors, and preview your countdown instantly.</p></article><article class="step-card"><div class="step-icon">💌</div><h3>3. Share your countdown</h3><p>Save your countdown, share its link with friends, or download a beautiful countdown image.</p></article></div></div></section>
-
-<section class="section" id="features"><div class="container"><div class="section-head"><span class="eyebrow">MADE FOR THE MOMENTS THAT MATTER</span><h2>Everything you need in one place</h2><p>Useful countdown tools, without an account or complicated setup.</p></div><div class="feature-grid">
-<article class="feature-card"><div class="feature-icon">⏱️</div><h3>Real-time countdown</h3><p>See days, hours, minutes, and seconds update automatically.</p></article><article class="feature-card"><div class="feature-icon">🎨</div><h3>Custom designs</h3><p>Choose from ten visual styles and personalize the colors.</p></article><article class="feature-card"><div class="feature-icon">🎉</div><h3>Event categories</h3><p>Start quickly with birthday, wedding, travel, and more.</p></article><article class="feature-card"><div class="feature-icon">🌍</div><h3>Time zone support</h3><p>Set the event time zone instead of guessing the visitor's local time.</p></article><article class="feature-card"><div class="feature-icon">💾</div><h3>Save events</h3><p>Keep multiple countdowns in your current browser.</p></article><article class="feature-card"><div class="feature-icon">🔗</div><h3>Shareable links</h3><p>Send a URL that recreates your countdown for other people.</p></article><article class="feature-card"><div class="feature-icon">🖼️</div><h3>Image downloads</h3><p>Export a countdown graphic for social media and messaging.</p></article><article class="feature-card"><div class="feature-icon">📱</div><h3>Mobile friendly</h3><p>Create and manage countdowns on phones, tablets, and desktops.</p></article></div></div></section>
-
-<section class="section" id="faq"><div class="container"><div class="section-head"><span class="eyebrow">GOOD TO KNOW</span><h2>Frequently asked questions</h2></div><div class="faq-list" id="faqList">
-<div class="faq-item"><button class="faq-q">What is a countdown generator?<span>＋</span></button><div class="faq-a">A countdown generator is an online tool that calculates and displays the time remaining until a specific future event.</div></div>
-<div class="faq-item"><button class="faq-q">Is this countdown generator free?<span>＋</span></button><div class="faq-a">Yes. You can create and customize countdowns for free without creating an account.</div></div>
-<div class="faq-item"><button class="faq-q">Can I create a birthday countdown?<span>＋</span></button><div class="faq-a">Yes. Select the birthday category, enter the date and time, and create your personalized countdown.</div></div>
-<div class="faq-item"><button class="faq-q">Can I share my countdown?<span>＋</span></button><div class="faq-a">Yes. Generate a shareable link and send it through supported social media and messaging platforms.</div></div>
-<div class="faq-item"><button class="faq-q">Does the countdown update automatically?<span>＋</span></button><div class="faq-a">Yes. The countdown recalculates the remaining time from the target timestamp every second. Your device clock should be accurate.</div></div>
-<div class="faq-item"><button class="faq-q">Can I customize the countdown design?<span>＋</span></button><div class="faq-a">Yes. Choose different styles, colors, backgrounds, and decorative elements.</div></div>
-<div class="faq-item"><button class="faq-q">Can I download my countdown?<span>＋</span></button><div class="faq-a">Yes. Export your countdown design as a PNG or JPEG image in several common dimensions.</div></div>
-<div class="faq-item"><button class="faq-q">Can I save multiple countdowns?<span>＋</span></button><div class="faq-a">Yes. Saved countdowns are stored locally in your browser. They do not automatically sync across devices or browsers.</div></div>
-<div class="faq-item"><button class="faq-q">Does it support different time zones?<span>＋</span></button><div class="faq-a">Yes. Select an IANA time zone for the event. The countdown targets the corresponding absolute moment.</div></div>
-<div class="faq-item"><button class="faq-q">Can I embed a countdown on another website?<span>＋</span></button><div class="faq-a">You can copy iframe markup based on the share URL. It works only after this page is hosted at a publicly accessible URL.</div></div>
-<div class="faq-item"><button class="faq-q">Does it work on mobile devices?<span>＋</span></button><div class="faq-a">Yes. The interface adapts to smartphones, tablets, and desktop screens.</div></div>
-<div class="faq-item"><button class="faq-q">Do I need to install anything?<span>＋</span></button><div class="faq-a">No. Use the tool directly in a modern web browser.</div></div>
-</div></div></section>
-
-<section class="section"><div class="container seo-copy"><div class="section-head"><h2>A free countdown timer for the moments that matter</h2><p>Make the wait part of the celebration.</p></div><p>Some moments deserve more than a date on a calendar. TimeNest is a free online countdown generator that helps you turn an upcoming occasion into a live, shareable timer. Create a birthday countdown, wedding countdown, vacation countdown, exam timer, holiday countdown, or product launch countdown in just a few steps.</p><h3>Create a custom event countdown online</h3><p>Choose the event date and time, select its time zone, and personalize the appearance with a collection of countdown themes. Your timer displays the remaining days, hours, minutes, and seconds. You can save countdowns in your browser, share a link, or export an image for a social post or invitation.</p><h3>Countdowns for birthdays, holidays, travel, and more</h3><p>Whether you're waiting for a birthday, planning a wedding, preparing for an important exam, or looking forward to a holiday, a countdown makes the occasion feel tangible. Use a ready-made template as a starting point, then adjust the event name, date, time, and colors to suit your plans.</p><h3>Private and simple by design</h3><p>Your countdown details are processed in your browser. Saved events are stored locally on the device and browser you use. A shared countdown URL contains the event details needed to recreate the timer, so share it only with people you want to see those details. Third-party advertising scripts, when enabled by the site owner, may have their own data practices.</p></div></section>
+<section id="how" class="wrap"><h2>How It Works</h2><div class="steps" id="steps"></div></section>
+<section id="features" class="wrap"><h2>Features</h2><div class="grid" id="fgrid"></div></section>
+<section id="faq" class="wrap faq"><h2>Frequently Asked Questions</h2><div id="fq"></div></section>
+<section class="wrap"><h2>About this free countdown maker</h2>
+ <p>TimeNest is a free online countdown timer for birthdays, weddings, holidays, vacations, exams and product launches. Every countdown is calculated from one exact target moment in the time zone you choose, so it stays correct across daylight saving changes and for friends in other countries.</p>
+ <p>Customize the look, save countdowns in your browser, share a link, download an image for social media, or embed a countdown on your own website.</p></section>
 </main>
-
-<!-- ADSTERRA FOOTER START --><div class="container ad-slot" id="ad-footer"><div class="ad-inner"><span class="ad-label">ADVERTISEMENT</span><!-- PASTE YOUR REAL ADSTERRA CODE HERE --></div></div><!-- ADSTERRA FOOTER END -->
-<footer class="footer"><div class="container"><div class="footer-inner"><div><a class="brand" href="#home"><span class="brand-mark">◷</span>TimeNest</a><p class="small-muted">Make Every Moment Count.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#generator">Create Countdown</a><a href="#templates">Templates</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#" class="placeholder-link">Privacy Policy</a><a href="#" class="placeholder-link">Terms of Use</a><a href="mailto:hello@your-domain.example">Contact</a></div></div><div class="copyright">© <span id="year"></span> TimeNest. All rights reserved. Replace placeholder legal/contact details before publishing.</div></div></footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="fullscreen-preview" id="fullscreenView"><button class="icon-btn close-full" id="closeFullscreen" aria-label="Close fullscreen">✕</button><div class="preview-card gradient" id="fullscreenCard"></div></div>
-<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><div class="modal-box"><div class="modal-head"><h3 id="shareTitle">Share your countdown</h3><button class="icon-btn" id="closeModal">✕</button></div><p class="small-muted">Anyone with this link can view the event details included in it.</p><textarea id="shareUrl" readonly></textarea><div class="editor-actions"><button class="btn btn-primary" id="modalCopy">Copy link</button><button class="btn btn-outline" id="nativeShare">Share…</button></div></div></div>
+<div class="ad" id="ad-footer" hidden><small>Advertisement</small><div class="slot"><!-- ADSTERRA FOOTER START --><!-- PASTE YOUR REAL ADSTERRA CODE HERE --><!-- ADSTERRA FOOTER END --></div></div>
+<footer><div class="wrap"><b>TimeNest</b> · Make Every Moment Count.
+ <nav aria-label="Footer"><a href="#top">Home</a><a href="#generator">Create Countdown</a><a href="#templates">Templates</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+ <span class="ph" title="Placeholder: add your page">Privacy Policy (placeholder)</span><span class="ph" title="Placeholder: add your page">Terms of Use (placeholder)</span><span class="ph" title="Placeholder: add your page">Contact (placeholder)</span></nav>
+ <p class="hint">Countdowns are saved only in your browser. Nothing is uploaded. Third-party ad scripts (such as Adsterra) may use their own tracking technologies under their own policies.</p>
+ <p>© <span id="yr"></span> TimeNest. Social links: add your own here.</p></div></footer>
 
 <script>
-"use strict";
-const ADS_ENABLED = true; // Set false to hide all ad placeholders.
-const $ = id => document.getElementById(id);
-const zoneList = ["Asia/Dhaka","Asia/Kolkata","Asia/Tokyo","Europe/London","Europe/Paris","America/New_York","America/Los_Angeles","Australia/Sydney","UTC"];
-const templates = [
-["🎂","My Birthday","Birthday","festive","A celebration of another wonderful year."],["🎈","Best Friend's Birthday","Birthday","gradient","Make their big day extra special."],["💐","Mom's Birthday","Birthday","elegant","A countdown to celebrating Mom."],["🎉","Sweet 16","Birthday","festive","A milestone worth celebrating."],["💍","Wedding Day","Love","elegant","The beginning of forever."],["💗","Anniversary","Love","gradient","Count down to another year together."],["💌","Valentine's Day","Love","elegant","A little countdown for a lot of love."],["🎄","Christmas","Holiday","festive","The most wonderful time of the year."],["🎆","New Year","Holiday","neon","Welcome a brand-new year."],["🌙","Eid Celebration","Holiday","elegant","Prepare for a joyful celebration."],["🏖️","Beach Vacation","Travel","nature","Sunshine, sand, and relaxation."],["✈️","Dream Trip","Travel","gradient","Your next adventure is getting closer."],["📚","Final Exam","Education","minimal","Stay focused until exam day."],["🎓","Graduation Day","Education","elegant","Celebrate all your hard work."],["🚀","Product Launch","Business","neon","The big launch is approaching."],["🏢","Store Opening","Business","gradient","Get ready to open your doors."],["👶","Baby Arrival","Family","elegant","A beautiful new chapter is coming."],["🎊","Family Reunion","Family","festive","Count down to being together."]
-];
-let state = {name:"My Special Day",date:"",time:"00:00",zone:Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC",category:"Birthday",description:"",style:"gradient",bg:"#7257f5",number:"#ffffff",text:"#ffffff",radius:"20",decorations:true,target:null};
-let activeSavedId = null, timer = null, toastTimer = null, filter = "All";
-const pad = n => String(n).padStart(2,"0");
-function localISODate(d=new Date()){return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;}
-function addMonthsClamped(date, months){const d=new Date(date);const day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+months);const last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();d.setDate(Math.min(day,last));return d;}
-function validZone(z){try{new Intl.DateTimeFormat("en-US",{timeZone:z}).format();return true}catch{return false}}
-function zonedTimestamp(dateStr,timeStr,zone){
- const [y,m,d]=dateStr.split("-").map(Number),[hh,mm]=timeStr.split(":").map(Number);
- if(!y||!m||!d||!Number.isFinite(hh)||!Number.isFinite(mm)) return NaN;
- // Interpret the wall-clock date/time in the requested IANA zone using Intl offset iteration.
- const desired=Date.UTC(y,m-1,d,hh,mm,0);
- let guess=desired;
- for(let i=0;i<4;i++){
-  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date(guess));
-  const v={};parts.forEach(p=>{if(p.type!=="literal")v[p.type]=Number(p.value)});
-  const represented=Date.UTC(v.year,v.month-1,v.day,v.hour,v.minute,v.second);
-  const delta=desired-represented;guess+=delta;if(delta===0)break;
- }
- // Detect nonexistent local times (DST spring-forward); ambiguous times resolve to the earlier matching instant.
- const p=new Intl.DateTimeFormat("en-CA",{timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date(guess));
- const q={};p.forEach(x=>{if(x.type!=="literal")q[x.type]=Number(x.value)});
- if(q.year!==y||q.month!==m||q.day!==d||q.hour!==hh||q.minute!==mm) return NaN;
- return guess;
-}
-function getTarget(){if(!state.date||!validZone(state.zone))return NaN;return zonedTimestamp(state.date,state.time,state.zone);}
-function remaining(target){let diff=Math.max(0,target-Date.now());let s=Math.floor(diff/1000);return {days:Math.floor(s/86400),hours:Math.floor(s%86400/3600),minutes:Math.floor(s%3600/60),seconds:s%60,ended:target<=Date.now()};}
-function digitHTML(r){return [["days",r.days],["hours",r.hours],["minutes",r.minutes],["seconds",r.seconds]].map(([k,v])=>`<div class="digit"><strong>${k==="days"?v:pad(v)}</strong><small>${k}</small></div>`).join("");}
-function safeText(s){return String(s??"");}
-function renderCountdown(){
- const target=state.target??getTarget(); if(!Number.isFinite(target))return;
- const r=remaining(target),digits=digitHTML(r);
- $("previewDigits").innerHTML=digits;$("heroDigits").innerHTML=digitHTML(remaining(Date.UTC(new Date().getUTCFullYear()+1,0,1)));
- $("previewTitle").textContent=state.name||"Your Event";$("previewDesc").textContent=state.description;
- $("previewDate").textContent=`${new Intl.DateTimeFormat(undefined,{dateStyle:"full",timeStyle:"short",timeZone:state.zone}).format(new Date(target))} · ${state.zone}`;
- const card=$("previewCard");card.className="preview-card "+state.style;
- card.style.setProperty("--count-bg",state.bg);card.style.setProperty("--number-color",state.number);card.style.setProperty("--count-text",state.text);card.style.setProperty("--digit-radius",state.radius+"px");
- if(state.style==="minimal"||state.style==="elegant"){card.style.background=state.bg;card.style.color=state.text;card.querySelectorAll(".digit strong").forEach(x=>x.style.color=state.number)}
- else if(state.style==="digital"||state.style==="gradient"||state.style==="neon"||state.style==="festive"||state.style==="glass"||state.style==="retro"||state.style==="nature"||state.style==="black"){card.style.background=state.bg;card.style.color=state.text;card.querySelectorAll(".digit strong").forEach(x=>x.style.color=state.number)}
- card.querySelectorAll(".spark").forEach(x=>x.classList.toggle("hidden",!state.decorations));
- $("fullscreenCard").className=card.className;$("fullscreenCard").style.cssText=card.style.cssText;$("fullscreenCard").innerHTML=card.innerHTML;
- if(r.ended){$("previewTitle").textContent=state.name||"Your Event";$("previewDesc").textContent="🎉 It's Time!";$("previewDigits").innerHTML='<div style="grid-column:1/-1;font-size:1.1rem;font-weight:700">The countdown has ended!</div>'}
- updateEmbed();
-}
-function readForm(){
- state.name=$("eventName").value.trim();state.date=$("eventDate").value;state.time=$("eventTime").value||"00:00";state.zone=$("eventZone").value;state.category=$("eventCategory").value;state.description=$("eventDescription").value.trim();state.bg=$("bgColor").value;state.number=$("numberColor").value;state.text=$("textColor").value;state.radius=$("cardRadius").value;state.decorations=$("decorations").checked;state.target=null;
-}
-function update(){
- readForm();const err=$("formError");err.textContent="";
- if(!state.name){err.textContent="Please enter an event name.";return false}
- if(!state.date){err.textContent="Please choose an event date.";return false}
- if(!validZone(state.zone)){err.textContent="Please choose a valid time zone.";return false}
- const target=getTarget();if(!Number.isFinite(target)){err.textContent="That local time may not exist because of a daylight-saving clock change. Choose another time.";return false}
- if(target<=Date.now()){err.textContent="Please choose a future date and time.";return false}
- state.target=target;renderCountdown();return true;
-}
-function fillForm(s){
- state={...state,...s};$("eventName").value=state.name;$("eventDate").value=state.date;$("eventTime").value=state.time;$("eventZone").value=state.zone;$("eventCategory").value=state.category;$("eventDescription").value=state.description;$("bgColor").value=state.bg;$("numberColor").value=state.number;$("textColor").value=state.text;$("cardRadius").value=state.radius;$("decorations").checked=state.decorations;
- document.querySelectorAll(".style-choice").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.style===state.style)));
- state.target=null;update();
-}
-function currentPayload(){readForm();const target=getTarget();return {...state,target:null};}
-function showToast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2600)}
-async function copyText(text){try{await navigator.clipboard.writeText(text);showToast("Copied to clipboard!");return true}catch{const el=document.createElement("textarea");el.value=text;document.body.append(el);el.select();let ok=false;try{ok=document.execCommand("copy")}catch{}el.remove();showToast(ok?"Copied to clipboard!":"Could not copy. Please copy it manually.");return ok}}
-function shareURL(){const p=currentPayload();const u=new URL(location.href);u.hash="";u.search="";Object.entries({event:p.name,date:p.date,time:p.time,zone:p.zone,category:p.category,description:p.description,theme:p.style,bg:p.bg,number:p.number,text:p.text,radius:p.radius,decor:p.decorations?"1":"0"}).forEach(([k,v])=>u.searchParams.set(k,v));return u.toString()}
-function openShare(){if(!update())return;const url=shareURL();$("shareUrl").value=url;$("shareModal").classList.add("open");updateEmbed()}
-function updateEmbed(){const field=$("embedCode");if(!field)return;try{const url=shareURL();field.value=`<iframe src="${url.replace(/&/g,"&amp;").replace(/"/g,"&quot;")}" width="600" height="250" loading="lazy" title="Event countdown"></iframe>`}catch{field.value=""}}
-function loadFromURL(){const p=new URLSearchParams(location.search);if(!p.has("event"))return;const date=p.get("date")||"",time=p.get("time")||"00:00",zone=p.get("zone")||state.zone;if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!/^\d{2}:\d{2}$/.test(time)||!validZone(zone))return;fillForm({name:(p.get("event")||"Shared Countdown").slice(0,70),date,time,zone,category:p.get("category")||"Custom Event",description:(p.get("description")||"").slice(0,180),style:["digital","minimal","gradient","neon","elegant","festive","glass","retro","nature","black"].includes(p.get("theme"))?p.get("theme"):"gradient",bg:/^#[0-9a-f]{6}$/i.test(p.get("bg"))?p.get("bg"):"#7257f5",number:/^#[0-9a-f]{6}$/i.test(p.get("number"))?p.get("number"):"#ffffff",text:/^#[0-9a-f]{6}$/i.test(p.get("text"))?p.get("text"):"#ffffff",radius:["12","20","30"].includes(p.get("radius"))?p.get("radius"):"20",decorations:p.get("decor")!=="0"});$("generator").scrollIntoView();}
-function saveCountdown(){if(!update())return;let list=[];try{list=JSON.parse(localStorage.getItem("timenest-countdowns")||"[]");if(!Array.isArray(list))list=[]}catch{}const item={...currentPayload(),id:activeSavedId||crypto.randomUUID?.()||String(Date.now()),savedAt:Date.now()};const index=list.findIndex(x=>x.id===item.id);if(index>=0)list[index]=item;else list.unshift(item);try{localStorage.setItem("timenest-countdowns",JSON.stringify(list));activeSavedId=item.id;renderSaved();showToast("Countdown saved in this browser.")}catch{showToast("Could not save. Browser storage may be full or disabled.")}}
-function renderSaved(){let list=[];try{list=JSON.parse(localStorage.getItem("timenest-countdowns")||"[]");if(!Array.isArray(list))list=[]}catch{}const root=$("savedGrid");root.innerHTML="";if(!list.length){root.innerHTML="<div class=\"empty\">You haven't saved any countdowns yet. Create your first countdown!</div>";return}list.forEach(x=>{const el=document.createElement("article");el.className="saved-card";const h=document.createElement("h3");h.textContent=x.name;const p=document.createElement("p");p.textContent=`${x.date} · ${x.time} · ${x.category}`;const actions=document.createElement("div");actions.className="saved-actions";[["Edit","edit"],["Share","share"],["Duplicate","duplicate"],["Delete","delete"]].forEach(([label,act])=>{const b=document.createElement("button");b.className="btn btn-outline";b.textContent=label;b.onclick=()=>savedAction(x,act);actions.append(b)});el.append(h,p,actions);root.append(el)})}
-function savedAction(x,act){if(act==="edit"){activeSavedId=x.id;fillForm(x);$("generator").scrollIntoView();showToast("Countdown loaded for editing.");return}if(act==="share"){fillForm(x);openShare();return}let list=[];try{list=JSON.parse(localStorage.getItem("timenest-countdowns")||"[]")}catch{}if(act==="delete"){list=list.filter(y=>y.id!==x.id);if(activeSavedId===x.id)activeSavedId=null;showToast("Countdown deleted.")}if(act==="duplicate"){list.unshift({...x,id:crypto.randomUUID?.()||String(Date.now()),name:x.name+" (Copy)"});showToast("Countdown duplicated.")}try{localStorage.setItem("timenest-countdowns",JSON.stringify(list))}catch{}renderSaved()}
-function setStyle(style){state.style=style;document.querySelectorAll(".style-choice").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.style===style)));update()}
-function renderTemplates(){const root=$("templateGrid"),query=$("templateSearch").value.toLowerCase();root.innerHTML="";templates.filter(t=>(filter==="All"||t[2]===filter)&&t.join(" ").toLowerCase().includes(query)).forEach(t=>{const c=document.createElement("article");c.className="template-card";const icon=document.createElement("div");icon.className="template-emoji";icon.textContent=t[0];const h=document.createElement("h3");h.textContent=t[1];const p=document.createElement("p");p.textContent=t[4];const b=document.createElement("button");b.className="btn btn-soft";b.textContent="Use template →";b.onclick=()=>{const categoryMap={Love:"Anniversary",Travel:"Vacation",Education:"Exam",Business:"Business Event",Family:"Baby Arrival"}; $("eventName").value=t[1];$("eventCategory").value=categoryMap[t[2]]||t[2];setStyle(t[3]);$("eventDescription").value=t[4];$("generator").scrollIntoView();showToast("Template applied. Choose your event date.")};c.append(icon,h,p,b);root.append(c)});if(!root.children.length)root.innerHTML='<div class="empty">No templates found. Try another search.</div>'}
-function renderPopular(){const items=[["🎆","New Year Countdown","Welcome a new beginning."],["🎄","Christmas Countdown","Make the festive wait magical."],["🎂","Birthday Countdown","Count down to their special day."],["💝","Valentine's Day","Celebrate love and connection."],["🎃","Halloween Countdown","Get ready for spooky season."],["🌙","Eid Countdown","Prepare for a joyful celebration."],["💍","Wedding Countdown","Count down to forever."],["🏝️","Vacation Countdown","Your getaway is getting closer."],["🎓","Graduation Countdown","Celebrate your achievement."],["📚","Exam Countdown","Make every study day count."],["🚀","Product Launch","Build excitement for launch day."],["👶","Baby Arrival","A beautiful new chapter awaits."]];items.forEach(([emoji,title,desc])=>{const c=document.createElement("article");c.className="popular-card";c.innerHTML=`<div class="template-emoji">${emoji}</div><h3></h3><p></p><button class="btn btn-soft">Create countdown →</button>`;c.querySelector("h3").textContent=title;c.querySelector("p").textContent=desc;c.querySelector("button").onclick=()=>{$("eventName").value=title.replace(" Countdown","");$("eventCategory").value=title.includes("Birthday")?"Birthday":title.includes("Wedding")?"Wedding":title.includes("Exam")?"Exam":"Holiday";$("generator").scrollIntoView()};$("popularGrid").append(c)})}
-function exportImage(){
- if(!update())return;const [w,h]=$("exportSize").value.split(",").map(Number),fmt=$("exportFormat").value;
- const canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;const ctx=canvas.getContext("2d"),r=remaining(getTarget());
- const styleBg={digital:"#33256f",minimal:"#fff",gradient:"#7257f5",neon:"#101322",elegant:"#f4eddf",festive:"#e54c65",glass:"#617eae",retro:"#172b25",nature:"#315e43",black:"#111"}[state.style]||state.bg;
- ctx.fillStyle=state.bg||styleBg;ctx.fillRect(0,0,w,h);
- if(state.style==="gradient"||state.style==="digital"||state.style==="festive"||state.style==="glass"||state.style==="nature"||state.style==="black"){const g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,styleBg);g.addColorStop(1,state.style==="gradient"?"#df6eaf":state.style==="nature"?"#8ca66d":state.style==="black"?"#332817":"#9a65c7");ctx.fillStyle=g;ctx.fillRect(0,0,w,h)}
- const fg=state.text||((state.style==="minimal"||state.style==="elegant")?"#282238":"#fff");ctx.textAlign="center";ctx.fillStyle=fg;
- const titleSize=Math.round(w*.055);ctx.font=`700 ${titleSize}px "DM Sans", sans-serif`;wrapText(ctx,state.name||"My Countdown",w*.82,h*.26,w*.8,titleSize*1.35);
- if(state.description){ctx.globalAlpha=.8;ctx.font=`${Math.round(w*.022)}px "DM Sans",sans-serif`;wrapText(ctx,state.description,w*.82,h*.36,w*.8,w*.032);ctx.globalAlpha=1}
- const values=[r.days,pad(r.hours),pad(r.minutes),pad(r.seconds)],labels=["DAYS","HOURS","MINUTES","SECONDS"],boxW=w*.19,boxH=h*.17,gap=w*.025,total=boxW*4+gap*3,start=(w-total)/2,top=h*.47;
- values.forEach((v,i)=>{const x=start+i*(boxW+gap);roundRect(ctx,x,top,boxW,boxH,Math.min(24,w*.02));ctx.fillStyle=state.style==="minimal"?"#f0edfa":"#ffffff22";ctx.fill();ctx.strokeStyle=state.style==="minimal"?"#ddd5ef":"#ffffff55";ctx.lineWidth=2;ctx.stroke();ctx.fillStyle=state.number||fg;ctx.font=`800 ${Math.round(w*.052)}px "DM Sans",sans-serif`;ctx.fillText(String(v),x+boxW/2,top+boxH*.58);ctx.fillStyle=fg;ctx.globalAlpha=.75;ctx.font=`600 ${Math.round(w*.014)}px "DM Sans",sans-serif`;ctx.fillText(labels[i],x+boxW/2,top+boxH*.82);ctx.globalAlpha=1});
- ctx.fillStyle=fg;ctx.globalAlpha=.8;ctx.font=`${Math.round(w*.018)}px "DM Sans",sans-serif`;ctx.fillText(new Intl.DateTimeFormat(undefined,{dateStyle:"full",timeStyle:"short",timeZone:state.zone}).format(new Date(getTarget())),w/2,h*.76);ctx.globalAlpha=1;
- ctx.font=`600 ${Math.round(w*.016)}px "DM Sans",sans-serif`;ctx.fillText("Made with TimeNest",w/2,h*.91);
- canvas.toBlob(blob=>{if(!blob){showToast("Image export failed. Please try again.");return}const a=document.createElement("a"),url=URL.createObjectURL(blob);a.href=url;a.download=(state.name||"countdown").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+". "+fmt;a.download=a.download.replace(". "+fmt,"."+fmt);document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);showToast("Your countdown image is ready!")},fmt==="jpeg"?"image/jpeg":"image/png",.92);
-}
-function wrapText(ctx,text,x,y,maxWidth,lineHeight){const words=String(text).split(" ");let line="",lines=[];for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);lines.slice(0,3).forEach((l,i)=>ctx.fillText(l,x,y+i*lineHeight))}
-function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
-function quickDate(btn){const d=new Date();if(btn.dataset.days)d.setDate(d.getDate()+Number(btn.dataset.days));if(btn.dataset.months){const next=addMonthsClamped(d,Number(btn.dataset.months));d.setTime(next.getTime())}$("eventDate").value=localISODate(d);update()}
+(()=>{'use strict';
+/* 1. CONFIGURATION */
+const ADS_ENABLED=true;
+const CATS=['Birthday','Wedding','Anniversary','Holiday','Vacation','Exam','Graduation','Product Launch','Business Event','Concert','Sports Event','Baby Arrival','Custom Event'];
+const ZONES=['Asia/Dhaka','Asia/Kolkata','Asia/Tokyo','Europe/London','Europe/Paris','America/New_York','America/Los_Angeles','Australia/Sydney','UTC'];
+const FONTS=['Plus Jakarta Sans','Playfair Display','Orbitron','Space Mono','Georgia','Arial'];
+const DT={confetti:'🎉',stars:'⭐',hearts:'❤️',balloons:'🎈',flowers:'🌸',snow:'❄️',fireworks:'🎆'};
+const POS=[[6,8],[88,10],[10,84],[88,82],[48,3],[2,46],[93,48],[30,90],[70,92],[24,16]];
+const LBL=['Days','Hours','Minutes','Seconds'],KEY='timenest.v1',MAP={name:'event',tz:'zone'};
+const PK=['bg1','bg2','tx','nm','lb','cd','ca','tf','nf','r','bw','bc','glow','deco','dt'];
+const STY={ // label,bg1,bg2,title,num,label,card,cardOpacity,titleFont,numFont,radius,borderW,borderC,glow,deco,decoType
+digital:['Modern Digital','#0f172a','#1e293b','#e2e8f0','#22d3ee','#94a3b8','#020617',.7,'Plus Jakarta Sans','Orbitron',14,0,'#22d3ee',0,0,'stars'],
+minimal:['Minimalist','#ffffff','#ffffff','#202238','#202238','#777b90','#f1f2f7',1,'Plus Jakarta Sans','Plus Jakarta Sans',10,1,'#e8eaf1',0,0,'stars'],
+gradient:['Gradient','#7257f5','#f472b6','#ffffff','#ffffff','#fde7f3','#ffffff',.18,'Plus Jakarta Sans','Plus Jakarta Sans',18,0,'#ffffff',0,0,'stars'],
+neon:['Neon','#0b0224','#1a0542','#f0abfc','#00f5ff','#f0abfc','#12002e',.8,'Orbitron','Orbitron',12,2,'#ff2bd6',1,1,'stars'],
+elegant:['Elegant','#fbf4e6','#f3e6c9','#4a3b22','#7a5c1e','#8b7b5e','#ffffff',.7,'Playfair Display','Playfair Display',6,1,'#d9c79b',0,0,'flowers'],
+festive:['Festive','#ff9a3c','#ff3d81','#ffffff','#ffffff','#fff4cc','#ffffff',.22,'Plus Jakarta Sans','Plus Jakarta Sans',16,0,'#ffffff',0,1,'confetti'],
+glass:['Glassmorphism','#6d5dfc','#2dd4bf','#ffffff','#ffffff','#e0f2fe','#ffffff',.2,'Plus Jakarta Sans','Plus Jakarta Sans',22,1,'#ffffff',0,0,'stars'],
+retro:['Retro','#2b1d0e','#4a2c0f','#ffb000','#ffb000','#c98a00','#1a1005',.9,'Space Mono','Space Mono',4,2,'#ffb000',0,0,'stars'],
+nature:['Nature','#14532d','#65a30d','#ecfccb','#ffffff','#d9f99d','#052e16',.45,'Playfair Display','Plus Jakarta Sans',20,0,'#ffffff',0,1,'flowers'],
+black:['Premium Black','#000000','#1a1a1a','#d4af37','#d4af37','#a8893a','#0d0d0d',.9,'Playfair Display','Playfair Display',8,1,'#d4af37',0,0,'stars']};
+const CTL=[['bg1','Background from','color'],['bg2','Background to (same = solid)','color'],['tx','Title color','color'],['nm','Number color','color'],['lb','Label color','color'],['cd','Number card color','color'],['ca','Card opacity','range',0,1,.05],['tf','Title font','select',FONTS],['nf','Number font','select',FONTS],['fs','Title size','range',18,60,1],['ns','Number size','range',.6,1.5,.05],['al','Text alignment','select',['left','center','right']],['r','Card corner radius','range',0,40,1],['bw','Border width','range',0,8,1],['bc','Border color','color'],['sp','Spacing','select',['compact','normal','spacious']],['dt','Decoration type','select',Object.keys(DT)],['deco','Show decorations','check'],['glow','Glow effect','check']];
+const TPL=[['Birthday','Birthday','gradient',"My Birthday|Best Friend's Birthday|Mom's Birthday|Dad's Birthday|Child's Birthday|Sweet 16|18th Birthday|21st Birthday|30th Birthday|50th Birthday"],
+['Wedding & Love','Wedding','elegant',"Wedding Day|Engagement Day|Anniversary|Valentine's Day|First Date Anniversary|Honeymoon|Romantic Surprise"],
+['Holidays','Holiday','festive',"New Year|Christmas|Halloween|Easter|Thanksgiving|Valentine's Day|Ramadan|Eid al-Fitr|Eid al-Adha|Diwali"],
+['Travel','Vacation','glass',"Summer Vacation|Beach Vacation|Dream Trip|Family Holiday|Flight Departure|Road Trip|Cruise Vacation"],
+['Education','Exam','digital',"Final Exam|Graduation Day|School Opening|University Admission|Scholarship Deadline|Assignment Deadline"],
+['Business','Business Event','black',"Product Launch|Website Launch|Store Opening|Business Anniversary|Marketing Campaign|Webinar|Conference"],
+['Entertainment','Concert','neon',"Concert|Music Festival|Movie Release|Game Release|Sports Final|Live Event"],
+['Family','Baby Arrival','nature',"Baby Arrival|Family Reunion|Baby Shower|Adoption Day|Family Celebration"]];
+const catOf=(g,t)=>/Graduation/.test(t)?'Graduation':/Product Launch/.test(t)?'Product Launch':/Sports/.test(t)?'Sports Event':(g[0]==='Wedding & Love'&&/Anniversary/.test(t))?'Anniversary':g[1];
+const TL=TPL.flatMap(g=>g[3].split('|').map(t=>({g:g[0],t,cat:catOf(g,t),sty:g[2]})));
+const POP=[['New Year','🎆','Holiday','neon','Start the year with a live countdown to midnight.'],['Christmas','🎄','Holiday','festive','Share the days left until Christmas morning.'],['Birthday','🎂','Birthday','gradient','Build excitement for the big day.'],["Valentine's Day",'💝','Holiday','gradient','Count down to something sweet.'],['Halloween','🎃','Holiday','retro','Time the spookiest night of the year.'],['Eid','🌙','Holiday','nature','Count down to a joyful celebration.'],['Wedding','💍','Wedding','elegant','Share every moment until "I do".'],['Summer Vacation','🏖️','Vacation','glass','Watch the days until your getaway.'],['Graduation','🎓','Graduation','black','Count down to the walk across the stage.'],['Exam','📚','Exam','digital','Stay focused on the date that matters.'],['Product Launch','🚀','Product Launch','minimal','Build hype for launch day.'],['Baby Arrival','👶','Baby Arrival','nature','Count down to meeting your little one.']];
+const FEAT=[['⏱️','Real-Time Countdown','Days, hours, minutes and seconds update every second from one exact target time.'],['🎨','Custom Countdown Designs','Ten styles, plus colors, fonts, borders and decorations.'],['🗂️','Multiple Event Categories','Birthdays, weddings, exams, launches and more.'],['🌍','Time Zone Support','Pick any IANA time zone, or use your own.'],['💾','Save Multiple Countdowns','Keep as many as you like in your browser.'],['🔗','Shareable Countdown Links','One link rebuilds your countdown for anyone.'],['🖼️','Countdown Image Downloads','Export PNG or JPEG in five social-media sizes.'],['📣','Social Media Sharing','Send to WhatsApp, Facebook, X or use your device share sheet.'],['🧩','Embed Countdown Widgets','Copy iframe code for your own website.'],['🔁','Recurring Events','Yearly, monthly or weekly, with a clear February 29 rule.'],['📱','Mobile-Friendly Interface','Touch-friendly controls and a single-column layout.'],['🔒','No Registration Required','No account and no uploads. Your data stays in your browser.']];
+const HOW=[['Create your event','Enter your event name, choose a date and time, and select the appropriate time zone.'],['Personalize your countdown','Choose your favorite theme, customize the colors, and preview your countdown instantly.'],['Share your countdown','Save your countdown, share its link with friends, or download a beautiful countdown image.']];
+const FAQ=[['What is a countdown generator?','A countdown generator is an online tool that calculates and displays the time remaining until a specific future event.'],['Is this countdown generator free?','Yes. You can create and customize countdowns for free without creating an account.'],['Can I create a birthday countdown?','Yes. Select the Birthday category, enter the date and time, and create your personalized countdown.'],['Can I share my countdown?','Yes. Copy the countdown link or send it to WhatsApp, Facebook or X. Your browser may also offer its own share sheet.'],['Does the countdown update automatically?','Yes. It updates every second using your device clock and the selected target time, and refreshes when you return to the tab.'],['Can I customize the countdown design?','Yes. Choose from ten styles, then change colors, fonts, borders, spacing and decorations.'],['Can I download my countdown?','Yes. You can export your countdown design as a PNG or JPEG image in several sizes. The image shows the time remaining when you download it.'],['Can I save multiple countdowns?','Yes. Saved countdowns are stored locally in your browser, so they will not appear on other devices.'],['Does the countdown support different time zones?','Yes. Choose a time zone for your event so the target moment is interpreted correctly.'],['Can I use this countdown on another website?','Yes. The embed feature generates iframe code for a publicly hosted countdown URL. It will not work from a local file.'],['Does it work on mobile devices?','Yes. The page is responsive and works on smartphones, tablets and desktop computers.'],['Do I need to install anything?','No. You can use the tool directly in a modern web browser.']];
+
+/* 2. HELPERS + STATE */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],pad=n=>String(n).padStart(2,'0');
+const h=(t,a={},...k)=>{const e=document.createElement(t);for(const x in a)x==='class'?e.className=a[x]:e.setAttribute(x,a[x]);e.append(...k);return e};
+const mem={},store={get(k){try{return localStorage.getItem(k)}catch{return mem[k]??null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{mem[k]=v;return false}}};
+const toast=(m,bad)=>{const t=$('#toast');t.textContent=m;t.className='show'+(bad?' bad':'');clearTimeout(toast.t);toast.t=setTimeout(()=>t.className='',3200)};
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const D={name:'',date:'',time:'09:00',tz:'auto',cat:'Birthday',desc:'',style:'gradient',fs:34,ns:1,al:'center',sp:'normal',rec:'none',leap:'feb28'};
+function preset(c,k){const a=STY[k];c.style=k;PK.forEach((p,i)=>c[p]=(p==='glow'||p==='deco')?!!a[i+1]:a[i+1])}
+preset(D,'gradient');
+
+/* 3. SANITIZING (URL + storage input is never trusted) */
+const HEX=/^#[0-9a-f]{6}$/i,RNG={ca:[0,1],r:[0,40],bw:[0,8],fs:[18,60],ns:[.6,1.5]};
+const ENUM={cat:CATS,style:Object.keys(STY),tf:FONTS,nf:FONTS,al:['left','center','right'],sp:['compact','normal','spacious'],rec:['none','year','month','week'],leap:['feb28','mar1'],dt:Object.keys(DT)};
+const okTz=z=>{try{new Intl.DateTimeFormat('en',{timeZone:z});return true}catch{return false}};
+function okDate(v){if(!/^\d{4}-\d\d-\d\d$/.test(v))return false;const[y,m,d]=v.split('-').map(Number),x=new Date(Date.UTC(y,m-1,d));return x.getUTCMonth()===m-1&&x.getUTCDate()===d&&y>=1970&&y<=2200}
+function clean(o){const c={...D};for(const k in D){const v=o[k];if(v==null)continue;
+ if(k==='name')c[k]=String(v).trim().slice(0,80);else if(k==='desc')c[k]=String(v).trim().slice(0,300);
+ else if(k==='date'){if(v===''||okDate(v))c[k]=v}else if(k==='time'){if(/^([01]\d|2[0-3]):[0-5]\d$/.test(v))c[k]=v}
+ else if(k==='tz'){if(v==='auto'||okTz(v))c[k]=v}else if(ENUM[k]){if(ENUM[k].includes(v))c[k]=v}
+ else if(RNG[k]){const n=+v;if(isFinite(n))c[k]=Math.min(RNG[k][1],Math.max(RNG[k][0],n))}
+ else if(k==='deco'||k==='glow')c[k]=v===true||v==='1'||v==='true';
+ else if(HEX.test(v))c[k]=v}
+ if(o.id&&/^[\w-]{1,30}$/.test(o.id))c.id=o.id;return c}
+
+/* 4. TIME ZONE UTILITIES (absolute timestamps, no ambiguous date strings) */
+const FM={},fmt=z=>FM[z]||(FM[z]=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'}));
+const rz=z=>z==='auto'?(Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'):z;
+const wall=(ts,z)=>{const p={};fmt(z).formatToParts(ts).forEach(x=>p[x.type]=+x.value);return p};
+const off=(ts,z)=>{const p=wall(ts,z);return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second)-Math.floor(ts/1000)*1000};
+function zoned(d,t,z){z=rz(z);const[y,m,dd]=d.split('-').map(Number),[hh,mi]=t.split(':').map(Number),g=Date.UTC(y,m-1,dd,hh,mi),u=g-off(g,z);return g-off(u,z)}
+const dim=(y,m)=>new Date(Date.UTC(y,m,0)).getUTCDate(),isLeap=y=>dim(y,2)===29;
+const todayIn=z=>{const p=wall(Date.now(),rz(z));return[p.year,p.month,p.day]};
+
+/* 5. COUNTDOWN ENGINE */
+function occ(c,i){let[y,m,d]=c.date.split('-').map(Number);
+ if(c.rec==='year'){y+=i;if(m===2&&d===29&&!isLeap(y)){if(c.leap==='mar1'){m=3;d=1}else d=28}}
+ else if(c.rec==='month'){const x=m-1+i;y+=Math.floor(x/12);m=x%12+1;d=Math.min(d,dim(y,m))}
+ else if(c.rec==='week'){const x=new Date(Date.UTC(y,m-1,d+7*i));y=x.getUTCFullYear();m=x.getUTCMonth()+1;d=x.getUTCDate()}
+ return zoned(`${y}-${pad(m)}-${pad(d)}`,c.time,c.tz)}
+function tgt(c,now){if(!c.date)return NaN;const k=[c.date,c.time,c.tz,c.rec,c.leap].join();
+ if(c._k!==k||(c.rec!=='none'&&c._t<=now)){c._k=k;let i=0,t=occ(c,0);if(c.rec!=='none')while(t<=now&&i<60000)t=occ(c,++i);c._t=t}return c._t}
+const parts=ms=>{const s=Math.floor(ms/1000);return[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60]};
+function stateTxt(rem){if(isNaN(rem))return'Pick a date to start your countdown';if(rem>0)return'';if(rem>-6e4)return"🎉 It's Time!";const[d,hh,m]=parts(-rem);return`The countdown has ended! (${d}d ${hh}h ${m}m ago)`}
+function whenTxt(c,t){try{return new Intl.DateTimeFormat(undefined,{dateStyle:'full',timeStyle:'short',timeZone:rz(c.tz)}).format(t)+' ('+rz(c.tz)+')'}catch{return''}}
+function problems(c,all){const e=[];if(all&&!c.name)e.push('Please enter an event name.');if(!c.date)e.push('Please choose an event date.');else if(c.rec==='none'&&tgt(c,Date.now())<=Date.now())e.push('That date and time has already passed. Choose a future date or turn on repeating.');return e}
+
+/* 6. COUNTDOWN RENDERING */
+const PVH='<div class="pv"><div class="dc" aria-hidden="true"></div><small class="cc"></small><h3 class="tt"></h3><p class="ds"></p><div class="un" role="timer"><div class="u"><b>00</b><i>Days</i></div><div class="u"><b>00</b><i>Hours</i></div><div class="u"><b>00</b><i>Minutes</i></div><div class="u"><b>00</b><i>Seconds</i></div></div><p class="st" hidden></p><p class="wh"></p></div>';
+const rgba=(x,a)=>{const n=parseInt(x.slice(1),16);return`rgba(${n>>16},${n>>8&255},${n&255},${a})`};
+const pvs=[];let main=null;
+function mk(host,get){host.innerHTML=PVH;const el=host.firstElementChild,p={el,get,b:$$('.u b',el),st:$('.st',el),un:$('.un',el),w:$('.wh',el)};pvs.push(p);paint(p);return p}
+function paint(p){const c=p.get(),s=p.el.style,g={compact:8,normal:14,spacious:22}[c.sp];
+ const v={'--b1':c.bg1,'--b2':c.bg2,'--t':c.tx,'--nm':c.nm,'--lb':c.lb,'--cd2':rgba(c.cd,c.ca),'--tf':`'${c.tf}'`,'--nf':`'${c.nf}'`,'--r':c.r+'px','--bw':c.bw+'px','--bc':c.bc,'--fs':c.fs,'--ns':c.ns,'--g':g+'px','--al':c.al};
+ for(const k in v)s.setProperty(k,v[k]);p.el.classList.toggle('gl',c.glow);
+ $('.cc',p.el).textContent=c.cat;$('.tt',p.el).textContent=c.name||'Your Event Name';$('.ds',p.el).textContent=c.desc;
+ const dc=$('.dc',p.el);dc.textContent='';if(c.deco)POS.forEach(q=>dc.append(h('span',{style:`left:${q[0]}%;top:${q[1]}%`},DT[c.dt])));
+ p.t=null;tick(p)}
+function tick(p){const c=p.get(),now=Date.now(),t=tgt(c,now),rem=t-now,u=rem>0?parts(rem):[0,0,0,0];
+ u.forEach((v,i)=>{const x=pad(v);if(p.b[i].textContent!==x)p.b[i].textContent=x});
+ const st=stateTxt(rem);p.st.textContent=st;p.st.hidden=!st;p.el.classList.toggle('soon',rem>0&&rem<864e5);
+ if(p.t!==t){p.t=t;p.w.textContent=isNaN(t)?'':whenTxt(c,t)}
+ const al=rem>0?`${u[0]} days ${u[1]} hours ${u[2]} minutes remaining`:st;if(p.al!==al){p.al=al;p.un.setAttribute('aria-label',al)}
+ if(p===main){const tt=$('#tot');tt.textContent=rem>0?`Total remaining: ${Math.floor(rem/36e5).toLocaleString()} hours · ${Math.floor(rem/6e4).toLocaleString()} minutes · ${Math.floor(rem/1e3).toLocaleString()} seconds`:'';
+  const k=rem>0&&rem<864e5?'soon':rem<=0?st:'';if(p.k!==k){p.k=k;if(k)$('#sr').textContent=(c.name||'Your event')+': '+(k==='soon'?'less than 24 hours remaining':k)}}}
+function loop(){pvs.forEach(tick);renderRem();setTimeout(loop,1000-Date.now()%1000)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)pvs.forEach(tick)});
+
+/* 7. THEME */
+function theme(t){document.documentElement.dataset.theme=t;const b=$('#th');if(b)b.textContent=t==='dark'?'☀️':'🌙';store.set('timenest.theme',t)}
+
+/* 8. FORM + STATE SYNC */
+let cur,saved=[],attempted=false,sharedCfg=null;
+const newCfg=()=>{const c=clean({}),[y,m,d]=todayIn('auto');c.date=new Date(Date.UTC(y,m-1,d+30)).toISOString().slice(0,10);return c};
+function fill(){$$('#gen [data-k]').forEach(i=>{const v=cur[i.dataset.k];if(i.type==='checkbox')i.checked=!!v;else i.value=v})
+ $$('#styles .sty').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===cur.style))}
+let raf=0;
+function changed(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{paint(main);const p=problems(cur,attempted);$('#err').textContent=p.join(' ');$('#lnk').value=cur.date?link(cur):'';$('#tzn').textContent=cur.tz==='auto'?`Date and time are in your device's local time (${rz('auto')}).`:`Date and time are in ${cur.tz}, wherever the viewer is.`;embedCode()})}
+function quick(q){const[y,m,d]=todayIn(cur.tz);if(q.d)return new Date(Date.UTC(y,m-1,d+q.d)).toISOString().slice(0,10);const x=m-1+q.m,yy=y+Math.floor(x/12),mm=x%12;return new Date(Date.UTC(yy,mm,Math.min(d,dim(yy,mm+1)))).toISOString().slice(0,10)}
+function attempt(){attempted=true;changed();const p=problems(cur,true);if(p.length){toast(p[0],true);return false}return true}
+const go=s=>{$(s).scrollIntoView();if(s==='#generator')$('[data-k=name]').focus({preventScroll:true})};
+
+/* 9. SHARE (URLSearchParams) */
+const base=()=>location.href.split(/[?#]/)[0];
+function link(c,embed){const p=new URLSearchParams();for(const k in D)p.set(MAP[k]||k,typeof c[k]==='boolean'?(c[k]?'1':'0'):c[k]);if(embed)p.set('embed','1');return base()+'?'+p}
+function fromUrl(q){const o={};for(const k in D){const v=q.get(MAP[k]||k);if(v!==null)o[k]=v}return clean(o)}
+async function copy(txt,ok){try{await navigator.clipboard.writeText(txt);toast(ok)}catch{const a=h('textarea');a.value=txt;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();let r=false;try{r=document.execCommand('copy')}catch{}a.remove();toast(r?ok:'Copy failed. Please copy the link from the box.',!r)}}
+const shareOk=()=>{const p=problems(cur,true);if(p.length){toast(p[0],true);return false}return true};
+const openW=u=>window.open(u,'_blank','noopener');
+const shareTxt=()=>`${cur.name}: ${whenTxt(cur,tgt(cur,Date.now()))}`;
+
+/* 10. IMAGE EXPORT (Canvas, same values as the preview) */
+function rr(x,a,b,w,hh,r){r=Math.min(r,w/2,hh/2);x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+hh,r);x.arcTo(a+w,b+hh,a,b+hh,r);x.arcTo(a,b+hh,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function draw(x,c,W,H){
+ const S=Math.min(W/1080,H/760),now=Date.now(),t=tgt(c,now),rem=t-now,u=rem>0?parts(rem):[0,0,0,0],m=Math.min(W,H);
+ const gr=x.createLinearGradient(0,0,W,H);gr.addColorStop(0,c.bg1);gr.addColorStop(1,c.bg2);x.fillStyle=gr;x.fillRect(0,0,W,H);
+ if(c.deco){x.textBaseline='top';x.textAlign='left';x.font=`${m*.055}px sans-serif`;POS.forEach(q=>x.fillText(DT[c.dt],Math.min(W*q[0]/100,W-m*.07),H*q[1]/100))}
+ const gp={compact:8,normal:14,spacious:22}[c.sp]*S*1.8,cw=Math.min((W*.88-3*gp)/4,210*S),ch=cw*1.2,mw=W*.86;
+ const ax=c.al==='left'?W*.07:c.al==='right'?W*.93:W/2,tp=c.fs*2*S,dp=26*S,cp=22*S;
+ const F={t:`700 ${tp}px '${c.tf}',serif`,d:`400 ${dp}px '${c.tf}',sans-serif`,s:`800 ${dp*1.2}px '${c.tf}',sans-serif`};
+ const wrap=(txt,font,max)=>{x.font=font;const L=[];let l='';for(const s of txt.split(/\s+/)){const n=l?l+' '+s:s;if(x.measureText(n).width>mw&&l){L.push(l);l=s}else l=n}if(l)L.push(l);return L.slice(0,max)};
+ const tl=wrap(c.name||'Your Event Name',F.t,3),dl=c.desc?wrap(c.desc,F.d,3):[],stx=stateTxt(rem),sl=stx?wrap(stx,F.s,2):[],wt=isNaN(t)?'':whenTxt(c,t),wl=wt?wrap(wt,F.d,2):[];
+ const tot=cp*1.7+tl.length*tp*1.2+dl.length*dp*1.4+24*S+ch+26*S+sl.length*dp*1.5+wl.length*dp*1.4;
+ let y=Math.max(20*S,(H-tot)/2);x.textAlign=c.al;x.textBaseline='top';
+ x.fillStyle=c.lb;x.font=`700 ${cp}px '${c.tf}',sans-serif`;x.fillText(c.cat.toUpperCase(),ax,y);y+=cp*1.7;
+ x.fillStyle=c.tx;x.font=F.t;tl.forEach(l=>{x.fillText(l,ax,y);y+=tp*1.2});
+ x.globalAlpha=.85;x.font=F.d;dl.forEach(l=>{x.fillText(l,ax,y);y+=dp*1.4});x.globalAlpha=1;
+ y+=24*S;const x0=(W-(4*cw+3*gp))/2;
+ u.forEach((v,i)=>{const cx=x0+i*(cw+gp);rr(x,cx,y,cw,ch,c.r*S*1.6);x.fillStyle=rgba(c.cd,c.ca);x.fill();if(c.bw){x.lineWidth=c.bw*S*1.6;x.strokeStyle=c.bc;x.stroke()}
+  x.textAlign='center';x.textBaseline='middle';x.fillStyle=c.nm;x.font=`700 ${cw*.44*c.ns}px '${c.nf}',monospace`;if(c.glow){x.shadowColor=c.nm;x.shadowBlur=24*S}
+  x.fillText(pad(v),cx+cw/2,y+ch*.42);x.shadowBlur=0;x.fillStyle=c.lb;x.font=`700 ${cw*.11}px '${c.tf}',sans-serif`;x.fillText(LBL[i].toUpperCase(),cx+cw/2,y+ch*.82)});
+ y+=ch+26*S;x.textAlign=c.al;x.textBaseline='top';
+ x.fillStyle=c.nm;x.font=F.s;sl.forEach(l=>{x.fillText(l,ax,y);y+=dp*1.5});x.fillStyle=c.lb;x.font=F.d;wl.forEach(l=>{x.fillText(l,ax,y);y+=dp*1.4});
+ if(c.bw){const lw=c.bw*S*3;x.strokeStyle=c.bc;x.lineWidth=lw;x.strokeRect(lw/2,lw/2,W-lw,H-lw)}}
+async function exportImg(){if(!shareOk())return;const b=$('#dl'),[w,hh]=$('#sz').value.split('x').map(Number),f=$('#fm').value;b.disabled=true;b.textContent='Rendering…';
+ try{if(document.fonts&&document.fonts.ready)await document.fonts.ready;const cv=h('canvas');cv.width=w;cv.height=hh;draw(cv.getContext('2d'),cur,w,hh);
+  const blob=await new Promise((ok,no)=>cv.toBlob(x=>x?ok(x):no(Error('empty')),f==='jpeg'?'image/jpeg':'image/png',.92));
+  const a=h('a',{href:URL.createObjectURL(blob),download:((cur.name||'my-event').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'my-event')+'-countdown.'+(f==='jpeg'?'jpg':'png')});
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast('Image downloaded.')}
+ catch(e){toast('Image export failed. Try a smaller size.',true)}finally{b.disabled=false;b.textContent='Download Image'}}
+
+/* 11. EMBED */
+function embedCode(){const u=link(cur,true).replace(/&/g,'&amp;').replace(/"/g,'&quot;'),w=$('#er').checked?'100%':Math.max(200,+$('#ew').value||600),hh=Math.max(100,+$('#eh').value||250);
+ $('#ec').value=cur.date?`<iframe src="${u}" width="${w}" height="${hh}" loading="lazy" style="border:0;max-width:100%" title="Event countdown"></iframe>`:'';
+ $('#en').textContent=location.protocol==='file:'?'You are viewing a local file. Embeds will not work until this page is hosted at a public URL.':'The embed only works while this page is hosted at a public URL.'}
+
+/* 12. SAVED COUNTDOWNS */
+const rmEls={};
+const persist=()=>{if(!store.set(KEY,JSON.stringify(saved.map(clean))))toast('Browser storage is unavailable. Saved for this visit only.',true)};
+function remTxt(c){const n=Date.now(),r=tgt(c,n)-n;if(isNaN(r))return'No date';if(r<=0)return'Ended';const[d,hh,m,s]=parts(r);return`${d}d ${hh}h ${m}m ${s}s`}
+function renderRem(){saved.forEach(c=>{const e=rmEls[c.id];if(e)e.textContent=remTxt(c)})}
+function renderSaved(){const g=$('#sgrid');g.textContent='';if(!saved.length){g.append(h('p',{class:'empty'},"You haven't saved any countdowns yet. Create your first countdown!"));return}
+ saved.forEach(c=>{const rm=h('div',{class:'rm'},remTxt(c));rmEls[c.id]=rm;const t=tgt(c,Date.now());
+  const b=h('div',{class:'b'});[['edit','Edit'],['dup','Duplicate'],['share','Share'],['del','Delete']].forEach(([a,l])=>b.append(h('button',{class:'btn sm alt','data-act':a,'data-id':c.id},l)));
+  g.append(h('div',{class:'card sv'},h('i',{class:'sw',style:`background:linear-gradient(135deg,${c.bg1},${c.bg2})`}),h('b',{},c.name||'Untitled'),h('small',{class:'hint'},c.cat+' · '+(isNaN(t)?'':whenTxt(c,t))),rm,b))})}
+function doSave(){if(!attempt())return;const c=clean(cur);if(!c.id)c.id='c'+Date.now().toString(36);cur.id=c.id;const i=saved.findIndex(s=>s.id===c.id);i<0?saved.unshift(c):saved[i]=c;persist();renderSaved();toast('Countdown saved in this browser.')}
+function savedAct(e){const b=e.target.closest('[data-act]');if(!b)return;const i=saved.findIndex(s=>s.id===b.dataset.id),c=saved[i];if(!c)return;
+ if(b.dataset.act==='edit'){cur=clean(c);fill();changed();go('#generator')}
+ else if(b.dataset.act==='dup'){const d=clean({...c,id:'c'+Date.now().toString(36),name:(c.name+' (copy)').slice(0,80)});saved.unshift(d);persist();renderSaved();toast('Countdown duplicated.')}
+ else if(b.dataset.act==='share')copy(link(c),'Countdown link copied.');
+ else if(confirm('Delete this countdown?')){saved.splice(i,1);persist();renderSaved()}}
+
+/* 13. TEMPLATES */
+let tcat='All';
+function renderTpl(){const q=$('#tq').value.trim().toLowerCase(),g=$('#tgrid');g.textContent='';
+ const L=TL.filter(t=>(tcat==='All'||t.g===tcat)&&(!q||(t.t+' '+t.g+' '+t.cat).toLowerCase().includes(q)));
+ if(!L.length)g.append(h('p',{class:'empty'},'No templates match your search.'));
+ L.forEach(t=>{const s=STY[t.sty];g.append(h('div',{class:'card tc'},h('i',{style:`background:linear-gradient(135deg,${s[1]},${s[2]})`}),h('b',{},t.t),h('small',{},t.cat+' · '+s[0]),h('button',{class:'btn sm','data-t':TL.indexOf(t)},'Apply Template')))})}
+function useTpl(name,cat,sty,desc){cur=clean({...cur,id:undefined,name,cat,desc});preset(cur,sty);fill();changed();go('#generator');toast('Applied. Now choose your date and time.')}
+
+/* 14. INIT */
 function init(){
- zoneList.concat([state.zone]).filter((v,i,a)=>a.indexOf(v)===i).forEach(z=>{const o=document.createElement("option");o.value=z;o.textContent=z+(z===Intl.DateTimeFormat().resolvedOptions().timeZone?" (your local zone)":"");$("eventZone").append(o)});$("eventZone").value=state.zone;
- const tomorrow=new Date();tomorrow.setDate(tomorrow.getDate()+1);$("eventDate").value=localISODate(tomorrow);
- $("year").textContent=new Date().getFullYear();
- document.querySelectorAll(".ad-slot").forEach(el=>el.dataset.enabled=String(ADS_ENABLED));
- document.querySelectorAll(".style-choice").forEach(b=>b.addEventListener("click",()=>setStyle(b.dataset.style)));
- ["eventName","eventDate","eventTime","eventZone","eventCategory","eventDescription","bgColor","numberColor","textColor","cardRadius","decorations"].forEach(id=>$(id).addEventListener("input",()=>{if(id==="eventName"||id==="eventDate"||id==="eventTime"||id==="eventZone"||id==="eventCategory"||id==="eventDescription"||id==="bgColor"||id==="numberColor"||id==="textColor"||id==="cardRadius"||id==="decorations")update()}));
- $("createBtn").onclick=()=>{if(update())showToast("Countdown updated!")};$("resetBtn").onclick=()=>{activeSavedId=null;fillForm({name:"My Special Day",date:localISODate(tomorrow),time:"00:00",zone:state.zone,category:"Birthday",description:"",style:"gradient",bg:"#7257f5",number:"#ffffff",text:"#ffffff",radius:"20",decorations:true});$("formError").textContent=""};
- $("saveBtn").onclick=saveCountdown;$("shareBtn").onclick=openShare;$("copyLinkBtn").onclick=()=>{if(update())copyText(shareURL())};
- $("downloadBtn").onclick=exportImage;
- $("whatsappBtn").onclick=()=>{if(update())window.open("https://wa.me/?text="+encodeURIComponent(state.name+" countdown: "+shareURL()),"_blank","noopener")};
- $("facebookBtn").onclick=()=>{if(update())window.open("https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(shareURL()),"_blank","noopener")};
- $("xBtn").onclick=()=>{if(update())window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(state.name+" countdown")+"&url="+encodeURIComponent(shareURL()),"_blank","noopener")};
- $("copyEmbedBtn").onclick=()=>copyText($("embedCode").value);
- $("closeModal").onclick=()=>$("shareModal").classList.remove("open");$("modalCopy").onclick=()=>copyText($("shareUrl").value);
- $("nativeShare").onclick=async()=>{if(navigator.share){try{await navigator.share({title:state.name,url:$("shareUrl").value})}catch{}}else copyText($("shareUrl").value)};
- $("shareModal").addEventListener("click",e=>{if(e.target===$("shareModal"))$("shareModal").classList.remove("open")});
- $("fullscreenBtn").onclick=()=>{$("fullscreenView").classList.add("open");if($("fullscreenView").requestFullscreen)$("fullscreenView").requestFullscreen().catch(()=>{})};
- $("closeFullscreen").onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();$("fullscreenView").classList.remove("open")};document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement)$("fullscreenView").classList.remove("open")});
- $("expandBtn").onclick=()=>$("previewPanel").scrollIntoView({behavior:"smooth",block:"center"});
- document.querySelectorAll(".quickdates button").forEach(b=>b.onclick=()=>quickDate(b));
- document.querySelectorAll(".filter-btn").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll(".filter-btn").forEach(x=>x.classList.toggle("active",x===b));renderTemplates()});
- $("templateSearch").oninput=renderTemplates;
- $("faqList").addEventListener("click",e=>{const b=e.target.closest(".faq-q");if(b)b.parentElement.classList.toggle("open")});
- $("themeToggle").onclick=()=>{document.body.classList.toggle("dark");localStorage.setItem("timenest-theme",document.body.classList.contains("dark")?"dark":"light");$("themeToggle").textContent=document.body.classList.contains("dark")?"☀":"☾"};
- try{if(localStorage.getItem("timenest-theme")==="dark")document.body.classList.add("dark")}catch{}
- $("themeToggle").textContent=document.body.classList.contains("dark")?"☀":"☾";
- $("menuBtn").onclick=()=>$("navlinks").classList.toggle("open");$("navlinks").addEventListener("click",e=>{if(e.target.tagName==="A")$("navlinks").classList.remove("open")});
- document.querySelectorAll(".placeholder-link").forEach(a=>a.onclick=e=>{e.preventDefault();showToast("Add your real legal page URL before publishing.")});
- renderTemplates();renderPopular();renderSaved();loadFromURL();update();timer=setInterval(renderCountdown,1000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)renderCountdown()});
-}
-init();
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"TimeNest Countdown Generator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"Create, customize, save, and share free countdown timers for special events.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+ const q=new URLSearchParams(location.search);
+ if(q.get('embed')==='1'){const c=fromUrl(q),host=h('div',{class:'ehost'});document.body.className='emb';document.body.prepend(host);mk(host,()=>c);loop();return}
+ theme(store.get('timenest.theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+ $('#yr').textContent=new Date().getFullYear();
+ $('#th').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+ $('#mb').onclick=()=>{const o=$('#nav').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)};
+ $('#nav').onclick=e=>{if(e.target.tagName==='A'){$('#nav').classList.remove('open');$('#mb').setAttribute('aria-expanded','false')}};
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});['generator','templates','saved','features','faq'].forEach(i=>io.observe($('#'+i)));
+ // ads
+ $$('.ad').forEach(a=>{if(!ADS_ENABLED){a.remove();return}const s=$('.slot',a),chk=()=>{a.hidden=!s.children.length};chk();new MutationObserver(chk).observe(s,{childList:true,subtree:true})});
+ // form controls
+ const tz=$('#tz');tz.append(h('option',{value:'auto'},`My local time (${rz('auto')})`));ZONES.forEach(z=>tz.append(h('option',{value:z},z)));
+ CATS.forEach(c=>$('#cat').append(h('option',{value:c},c)));
+ QK().forEach(([l,o])=>$('#quick').append(h('button',{class:'chip',type:'button'},l)));
+ $('#quick').onclick=e=>{const i=[...$('#quick').children].indexOf(e.target);if(i>=0){cur.date=quick(QK()[i][1]);fill();changed()}};
+ Object.entries(STY).forEach(([k,s])=>$('#styles').append(h('button',{class:'sty','data-s':k,type:'button','aria-pressed':'false'},h('i',{style:`background:linear-gradient(135deg,${s[1]},${s[2]})`}),s[0])));
+ $('#styles').onclick=e=>{const b=e.target.closest('.sty');if(b){preset(cur,b.dataset.s);fill();changed()}};
+ CTL.forEach(([k,l,t,a,b,c])=>{const f=h('label',{});let i;
+  if(t==='select'){i=h('select',{'data-k':k});(a).forEach(o=>i.append(h('option',{value:o},cap(o))))}
+  else if(t==='check'){i=h('input',{type:'checkbox','data-k':k})}else i=h('input',{type:t,'data-k':k,...(t==='range'?{min:a,max:b,step:c}:{})});
+  t==='check'?f.append(i,l):f.append(l,i);$('#ctl').append(f)});
+ $('#gen').addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;cur[k]=t.type==='checkbox'?t.checked:t.type==='range'?+t.value:t.value;changed()});
+ ['er','ew','eh'].forEach(i=>$('#'+i).addEventListener('input',embedCode));
+ // state
+ saved=(()=>{try{return JSON.parse(store.get(KEY)||'[]').map(clean).filter(c=>c.id)}catch{return[]}})();
+ cur=newCfg();
+ if(q.has('event')||q.has('date')){sharedCfg=fromUrl(q);cur=clean({...sharedCfg,id:undefined});$('#shared').hidden=false}
+ main=mk($('#mainPv'),()=>cur);fill();changed();
+ // hero demo: New Year in the visitor's local time
+ const hero=clean({name:'New Year Celebration',cat:'Holiday',date:`${new Date().getFullYear()+1}-01-01`,time:'00:00'});preset(hero,'neon');mk($('#heroPv'),()=>hero);
+ // actions
+ $('#create').onclick=()=>{if(attempt()){toast('Countdown created. Save it or share it below.');if(innerWidth<900)$('#pvw').scrollIntoView()}};
+ $('#save').onclick=doSave;
+ $('#reset').onclick=()=>{cur=newCfg();attempted=false;fill();changed()};
+ $('#xp').onclick=()=>$('#pvw').classList.add('xp');$('#pvw').onclick=e=>{if(e.target.id==='pvw')$('#pvw').classList.remove('xp')};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#pvw').classList.remove('xp')});
+ $('#fs').onclick=()=>{const el=main.el,f=el.requestFullscreen||el.webkitRequestFullscreen;f?f.call(el).catch(()=>toast('Fullscreen was blocked by your browser.',true)):toast('Fullscreen is not supported on this browser.',true)};
+ $('#cl').onclick=()=>{if(shareOk())copy(link(cur),'Countdown link copied.')};
+ $('#cd').onclick=()=>{if(shareOk())copy(shareTxt()+'\n'+link(cur),'Event details copied.')};
+ $('#wa').onclick=()=>{if(shareOk())openW('https://wa.me/?text='+encodeURIComponent(shareTxt()+' '+link(cur)))};
+ $('#fb').onclick=()=>{if(shareOk())openW('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link(cur)))};
+ $('#xx').onclick=()=>{if(shareOk())openW('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(link(cur)))};
+ if(navigator.share){$('#nat').hidden=false;$('#nat').onclick=()=>{if(shareOk())navigator.share({title:cur.name,text:shareTxt(),url:link(cur)}).catch(()=>{})}}
+ $('#dl').onclick=exportImg;$('#ecp').onclick=()=>{if(shareOk())copy($('#ec').value,'Embed code copied.')};
+ $('#epv').onclick=()=>{if(!shareOk())return;const u=link(cur,true),f=h('iframe',{src:u,title:'Embed preview',loading:'lazy',style:`border:0;max-width:100%;margin-top:10px;width:${$('#er').checked?'100%':(+$('#ew').value||600)+'px'};height:${+$('#eh').value||250}px`});$('#ep').textContent='';$('#ep').append(f)};
+ $('#sgrid').onclick=savedAct;$('#newc').onclick=()=>{cur=newCfg();attempted=false;fill();changed();go('#generator')};
+ // templates, popular, features, how, faq
+ const tc=$('#tcats');['All',...TPL.map(g=>g[0])].forEach(c=>tc.append(h('button',{class:'chip',type:'button','aria-pressed':c==='All'},c)));
+ tc.onclick=e=>{if(e.target.classList.contains('chip')){tcat=e.target.textContent;$$('.chip',tc).forEach(b=>b.setAttribute('aria-pressed',b===e.target));renderTpl()}};
+ $('#tq').oninput=renderTpl;
+ $('#tgrid').onclick=e=>{const b=e.target.closest('[data-t]');if(b){const t=TL[+b.dataset.t];useTpl(t.t,t.cat,t.sty,'Counting down to '+t.t+'.')}};
+ renderTpl();renderSaved();
+ POP.forEach((p,i)=>$('#pgrid').append(h('div',{class:'card tc'},h('b',{style:'font-size:2rem'},p[1]),h('b',{},p[0]+' Countdown'),h('small',{},p[4]),h('button',{class:'btn sm','data-p':i},'Create Countdown'))));
+ $('#pgrid').onclick=e=>{const b=e.target.closest('[data-p]');if(b){const p=POP[+b.dataset.p];useTpl(p[0],p[2],p[3],'')}};
+ HOW.forEach((s,i)=>$('#steps').append(h('div',{class:'card'},h('h3',{},`Step ${i+1}: ${s[0]}`),h('p',{class:'sub'},s[1]))));
+ FEAT.forEach(f=>$('#fgrid').append(h('div',{class:'card feat'},h('b',{'aria-hidden':'true'},f[0]),h('h3',{},f[1]),h('p',{class:'sub'},f[2]))));
+ FAQ.forEach(f=>$('#fq').append(h('details',{},h('summary',{},f[0]),h('p',{},f[1]))));
+ const ld=h('script',{type:'application/ld+json'});ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:FAQ.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))});document.head.append(ld);
+ if(sharedCfg)go('#generator');
+ loop()}
+const QK=()=>[['Tomorrow',{d:1}],['In 7 days',{d:7}],['In 30 days',{d:30}],['In 90 days',{d:90}],['In 6 months',{m:6}],['In 1 year',{m:12}]];
+try{init()}catch(e){console.error('TimeNest init failed',e)}
+})();
 </script>
 </body>
 </html>
